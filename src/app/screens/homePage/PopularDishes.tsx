@@ -1,76 +1,52 @@
-// Builds the PopularDishes showcase section displaying top-viewed dishes with photo overlays.
-import React from "react"; // React library for component markup.
-import { Box, Container, Stack } from "@mui/material"; // Material UI layout primitives.
-import Card from "@mui/joy/Card"; // Joy UI Card container.
-import CardContent from "@mui/joy/CardContent"; // Joy UI card content container.
-import CardCover from "@mui/joy/CardCover"; // Joy UI card background media cover.
-import CardOverflow from "@mui/joy/CardOverflow"; // Joy UI overflow content container.
-import Typography from "@mui/joy/Typography"; // Joy UI typography text styling.
-import { CssVarsProvider } from "@mui/joy/styles"; // Joy UI theme variable scope provider.
-import DescriptionOutlinedIcon from "@mui/icons-material/DescriptionOutlined"; // Description note icon.
-import VisibilityIcon from "@mui/icons-material/Visibility"; // Eye view counter icon.
+import React from "react";
+import { Stack, Container, Box } from "@mui/material";
 
-import { useSelector } from "react-redux"; // Hook to extract state from Redux store.
-import { createSelector } from "reselect"; // Reselect memoization helper.
-import { retrievePopularDishes } from "./selector"; // Selector extracting popular dishes.
-import { serverApi } from "../../../lib/config"; // Root backend API address.
-import { Product } from "../../../lib/types/product"; // Product entity interface.
+import Card from "@mui/joy/Card";
+import CardCover from "@mui/joy/CardCover";
+import CardContent from "@mui/joy/CardContent";
+import Typography from "@mui/joy/Typography";
+import { CssVarsProvider } from "@mui/joy/styles";
+import CardOverflow from "@mui/joy/CardOverflow";
+import VisibilityIcon from "@mui/icons-material/Visibility";
+import DescriptionOutlinedIcon from "@mui/icons-material/DescriptionOutlined";
 
-/** REDUX SELECTOR MEMOIZER */
+import { useSelector } from "react-redux";
+import { createSelector } from "reselect";
+import { retrievePopularDishes } from "./selector";
+import { Product } from "../../../lib/types/product";
+import { serverApi } from "../../../lib/config";
+
+/** REDUX SLICE & SELECTOR **/
 const popularDishesRetriever = createSelector(
   retrievePopularDishes,
-  (popularDishes) => ({ popularDishes }), // Wraps array in memoized object.
+  (popularDishes) => ({ popularDishes }),
 );
 
-// Displays top-rated and most viewed dishes with background cover images.
 export default function PopularDishes() {
-  const { popularDishes } = useSelector(popularDishesRetriever); // Reads popular dishes from Redux.
+  const { popularDishes } = useSelector(popularDishesRetriever);
 
+  //console.log("popularDishes: ", popularDishes);
   return (
     <div className="popular-dishes-frame">
-      {" "}
-      {/* Container frame */}
       <Container>
-        {" "}
-        {/* Constrained width */}
         <Stack className="popular-section">
-          {" "}
-          {/* Vertical stack layout */}
-          <Box className="category-title">Popular Dishes</Box>{" "}
-          {/* Section heading */}
+          <Box className="category-title">Popular Dishes</Box>
           <Stack className="cards-frame">
-            {" "}
-            {/* Horizontal flex container holding dish cards */}
             {popularDishes.length !== 0 ? (
               popularDishes.map((product: Product) => {
-                // Resolves absolute or relative backend image URL.
-                const imagePath = product.productImages?.[0]
-                  ? `${serverApi}/${product.productImages[0]}`
-                  : "";
-
+                const imagePath = `${serverApi}/${product.productImages[0]}`;
                 return (
                   <CssVarsProvider key={product._id}>
-                    {" "}
-                    {/* Provides Joy UI styling to card */}
                     <Card className={"card"}>
-                      {" "}
-                      {/* Card container */}
-                      {/* Background dish photograph */}
                       <CardCover>
-                        <img src={imagePath} alt={product.productName} />
+                        <img src={imagePath} alt="" />
                       </CardCover>
-                      {/* Semi-transparent dark gradient cover overlay for readability */}
-                      <CardCover className="card-cover" />
-                      {/* Dish title and view count placed at bottom of card */}
+                      <CardCover className={"card-cover"} />
                       <CardContent sx={{ justifyContent: "flex-end" }}>
                         <Stack
-                          direction="row"
-                          sx={{
-                            justifyContent: "space-between",
-                            alignItems: "center",
-                          }}
+                          flexDirection={"row"}
+                          justifyContent={"space-between"}
                         >
-                          {/* Dish name heading */}
                           <Typography
                             level="h2"
                             fontSize="lg"
@@ -79,28 +55,24 @@ export default function PopularDishes() {
                           >
                             {product.productName}
                           </Typography>
-
-                          {/* View count indicator */}
                           <Typography
                             sx={{
-                              display: "flex",
-                              alignItems: "center",
-                              color: "neutral.300",
                               fontWeight: "md",
+                              color: "neutral.300",
+                              alignItems: "center",
+                              display: "flex",
                             }}
                           >
-                            {product.productViews ?? 0}
+                            {product.productViews}
                             <VisibilityIcon
                               sx={{ fontSize: 25, marginLeft: "5px" }}
                             />
                           </Typography>
                         </Stack>
                       </CardContent>
-                      {/* Bottom card footer displaying short dish description */}
                       <CardOverflow
                         sx={{
                           display: "flex",
-                          alignItems: "center",
                           gap: 1.5,
                           py: 1.5,
                           px: "var(--Card-padding)",
@@ -120,11 +92,7 @@ export default function PopularDishes() {
                 );
               })
             ) : (
-              <Box className="no-data">
-                {" "}
-                {/* Fallback message when catalog is empty */}
-                Popular products are not available!
-              </Box>
+              <Box className="no-data">Popular products are not available!</Box>
             )}
           </Stack>
         </Stack>

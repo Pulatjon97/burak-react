@@ -339,3 +339,391 @@
     grid-template-columns: 1fr; /* Sets grid template columns to 1fr. */
   } /* Ends the current style rule. */
 } /* Ends the current style rule. */
+
+/* Layout for the current orders page components. */
+.order-page,
+.order-page * {
+  box-sizing: border-box;
+}
+
+.order-page {
+  min-height: 620px;
+  padding: 28px 20px 56px;
+  background: #f8f8ff;
+}
+
+.order-container.MuiContainer-root {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: start;
+  gap: 32px;
+  width: 100%;
+  max-width: 1160px;
+  padding: 0;
+}
+
+.order-left,
+.order-main-content {
+  min-width: 0;
+  width: 100%;
+}
+
+.order-nav-frame .MuiTabs-root {
+  min-height: 48px;
+  border-bottom: 1px solid #dedee4;
+}
+
+.order-nav-frame .MuiTabs-indicator {
+  height: 2px;
+  background: #343434;
+}
+
+.order-nav-frame .MuiTab-root {
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 16px;
+  color: #d7b686;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  text-transform: none;
+}
+
+.order-nav-frame .MuiTab-root.Mui-selected {
+  color: #343434;
+}
+
+.order-main-content .MuiTabPanel-root {
+  padding: 18px 0 0;
+}
+
+.order-main-box {
+  width: 100%;
+  margin: 0 0 18px;
+  padding: 18px 20px 14px;
+  overflow: hidden;
+  border: 1px solid #dcdeee;
+  border-radius: 14px;
+  background: #f8f8ff;
+  box-shadow: 0 5px 9px rgba(0, 0, 0, 0.18), inset 0 0 14px rgba(168, 168, 204, 0.5);
+}
+
+.order-box-scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.orders-name-price {
+  display: grid;
+  grid-template-columns: 56px minmax(100px, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  min-height: 60px;
+  width: 100%;
+}
+
+.order-dish-img {
+  display: block;
+  width: 56px;
+  height: 56px;
+  max-width: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.title-dish {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: #171717;
+  font-family: "Poppins", sans-serif;
+  font-size: 19px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.price-box {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+}
+
+.price-box p,
+.box-total p {
+  margin: 0;
+  color: #343434;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+}
+
+.price-box img,
+.box-total img {
+  display: block;
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.price-box p:last-child {
+  margin-left: 5px !important;
+}
+
+.total-price-box {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #dedee4;
+}
+
+.box-total {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-right: auto;
+}
+
+.total-price-box .MuiButton-root {
+  min-width: 104px;
+  min-height: 38px;
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.total-price-box .cancel-button {
+  background: #d7b686;
+}
+
+.total-price-box .pay-button {
+  background: #69b65d;
+}
+
+.total-price-box .verify-button {
+  background: #398bd0;
+}
+
+.data-compl {
+  margin: 0 4px;
+  color: #555;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.order-right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  padding-top: 48px;
+}
+
+.order-info-box,
+.order-payment-box {
+  width: 100%;
+  border: 1px solid #dcdeee;
+  border-radius: 14px;
+  background: #f8f8ff;
+  box-shadow: 0 5px 9px rgba(0, 0, 0, 0.18), inset 0 0 14px rgba(168, 168, 204, 0.5);
+}
+
+.order-info-box {
+  padding: 18px 14px 10px;
+}
+
+.member-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 188px;
+}
+
+.order-user-img {
+  position: relative;
+  width: 88px;
+  height: 88px;
+}
+
+.order-user-avatar {
+  display: block;
+  width: 88px;
+  height: 88px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+.order-user-icon-box {
+  position: absolute;
+  right: -5px;
+  bottom: -5px;
+  width: 26px;
+  height: 26px;
+  padding: 4px;
+  border-radius: 50%;
+  background: #f8f8ff;
+}
+
+.order-user-prof-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.order-user-name {
+  margin-top: 8px;
+  color: #171717;
+  font-family: Georgia, serif;
+  font-size: 24px;
+}
+
+.order-user-prof {
+  margin-top: 2px;
+  color: #999;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.liner {
+  height: 1px;
+  margin: 0 0 10px;
+  background: #aaa;
+}
+
+.order-user-address {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  color: #343434;
+  font-size: 12px;
+}
+
+.location-icon {
+  color: #263759;
+  font-size: 19px !important;
+}
+
+.order-payment-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 12px 12px;
+}
+
+.card-input,
+.card-half-input {
+  min-width: 0;
+  height: 34px;
+  padding: 7px 9px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: transparent;
+  color: #555;
+  font: 12px "Poppins", sans-serif;
+}
+
+.card-half-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.cards-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 8px;
+  padding-top: 12px;
+}
+
+.cards-box img {
+  display: block;
+  width: 34px;
+  height: 24px;
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .order-container.MuiContainer-root {
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 20px;
+  }
+
+  .order-main-box {
+    padding: 16px 14px 12px;
+  }
+
+  .orders-name-price {
+    grid-template-columns: 48px minmax(90px, 1fr) auto;
+    gap: 10px;
+  }
+
+  .order-dish-img {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@media (max-width: 700px) {
+  .order-page {
+    min-height: 0;
+    padding: 22px 14px 40px;
+  }
+
+  .order-container.MuiContainer-root {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .order-right {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .order-nav-frame .MuiTab-root {
+    padding: 0 7px;
+    font-size: 10px;
+  }
+
+  .orders-name-price {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .order-dish-img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .price-box {
+    grid-column: 2;
+    margin-top: -5px;
+  }
+
+  .price-box p,
+  .box-total p {
+    font-size: 11px;
+  }
+
+  .order-right {
+    grid-template-columns: 1fr;
+  }
+
+  .total-price-box {
+    gap: 8px;
+  }
+
+  .total-price-box .MuiButton-root {
+    flex: 1 1 40%;
+  }
+}

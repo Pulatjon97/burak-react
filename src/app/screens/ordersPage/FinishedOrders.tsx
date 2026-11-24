@@ -1,17 +1,97 @@
-import OrderCard from "./OrderCard"; // Brings a module or named value into this file so the code can use it.
-import OrderEmptyState from "./OrderEmptyState"; // Brings a module or named value into this file so the code can use it.
-import type { Order } from "./orderTypes"; // Brings a module or named value into this file so the code can use it.
+import React from "react";
+import { Box, Stack } from "@mui/material";
+import TabPanel from "@mui/lab/TabPanel";
 
-const finishedOrders: Order[] = []; // Creates finished orders so the next steps can use this value.
+import { useSelector } from "react-redux";
+import { createSelector } from "reselect";
 
-export default function FinishedOrders() { // Makes this the main value other files receive when they import this file.
-  if (finishedOrders.length === 0) return <OrderEmptyState /* Creates order empty state for this part of the page. */ status="finished" /* Sets status for this component. */ />;
+import { Product } from "../../../lib/types/product";
+import { serverApi } from "../../../lib/config";
+import { retrieveFinishedOrders } from "./selector";
+import { Order, OrderItem } from "../../../lib/types/orders";
 
-  return ( // Sends this value back to the function caller.
-    <div /* Groups page content. */ className="orders-list" /* Applies the CSS class used to style this element. */>
-      {finishedOrders.map((order) => (
-        <OrderCard /* Creates order card for this part of the page. */ key={order.id} /* Gives this list item a stable identity for React. */ order={order} /* Sets order for this component. */ status="finished" /* Sets status for this component. */ />
-      ))}
-    </div /* Closes div after its child content. */>
-  ); // Closes the current expression or group.
-} // Closes the current function, condition, or object.
+/** REDUX SLICE & SELECTOR **/
+const finishedOrdersRetriever = createSelector(
+  retrieveFinishedOrders,
+  (finishedOrders) => ({ finishedOrders }),
+);
+
+export default function FinishedOrders() {
+  const { finishedOrders } = useSelector(finishedOrdersRetriever);
+  return (
+    <TabPanel value={"3"}>
+      <Stack>
+        {finishedOrders?.map((order: Order) => {
+          return (
+            <Box key={order._id} className={"order-main-box"}>
+              <Box className={"order-box-scroll"}>
+                {order?.orderItems?.map((item: OrderItem) => {
+                  const product: Product = order.productData.filter(
+                    (ele: Product) => item.productId === ele._id,
+                  )[0];
+
+                  const imagePath = `${serverApi}/${product.productImages[0]}`;
+                  return (
+                    <Box key={item._id} className={"orders-name-price"}>
+                      <img
+                        src={imagePath}
+                        className={"order-dish-img"}
+                        alt=""
+                      />
+                      <p className={"title-dish"}>{product.productName}</p>
+                      <Box className={"price-box"}>
+                        <p>${item.itemPrice}</p>
+                        <img src={"/icons/close.svg"} alt="" />
+                        <p>{item.itemQuantity}</p>
+                        <img src={"/icons/pause.svg"} alt="" />
+                        <p style={{ marginLeft: "15px" }}>
+                          ${item.itemQuantity * item.itemPrice}
+                        </p>
+                      </Box>
+                    </Box>
+                  );
+                })}
+              </Box>
+
+              <Box className={"total-price-box finished"}>
+                <Box className={"box-total"}>
+                  <p>Product price</p>
+                  <p>${order.orderTotal - order.orderDelivery}</p>
+                  <img
+                    src={"/icons/plus.svg"}
+                    style={{ marginLeft: "20px" }}
+                    alt=""
+                  />
+                  <p>Delivery cost</p>
+                  <p>${order.orderDelivery}</p>
+                  <img
+                    src={"/icons/pause.svg"}
+                    style={{ marginLeft: "20px" }}
+                    alt=""
+                  />
+                  <p>Total</p>
+                  <p>${order.orderTotal}</p>
+                </Box>
+              </Box>
+            </Box>
+          );
+        })}
+
+        {!finishedOrders ||
+          (finishedOrders.length === 0 && (
+            <Box
+              display={"flex"}
+              flexDirection={"row"}
+              justifyContent={"center"}
+            >
+              <img
+                src={"/icons/noimage-list.svg"}
+                style={{ width: 300, height: 300 }}
+                alt=""
+              />
+            </Box>
+          ))}
+      </Stack>
+    </TabPanel>
+  );
+}

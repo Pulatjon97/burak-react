@@ -1,7 +1,7 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { OrdersPageState } from "../../../lib/types/screen";
+import { OrderPageState } from "../../../lib/types/screen";
 
-const initialState: OrdersPageState = {
+const initialState: OrderPageState = {
   pausedOrders: [],
   processOrders: [],
   finishedOrders: [],
@@ -27,4 +27,5 @@ export const { setPausedOrders, setProcessOrders, setFinishedOrders } =
   ordersPageSlice.actions;
 
 const OrdersPageReducer = ordersPageSlice.reducer;
+
 export default OrdersPageReducer;

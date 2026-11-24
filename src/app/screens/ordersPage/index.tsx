@@ -1,67 +1,155 @@
-import { useState } from "react"; // Brings a module or named value into this file so the code can use it.
-import { Box, Container, Tab, Tabs } from "@mui/material"; // Brings a module or named value into this file so the code can use it.
-import LocationOnIcon from "@mui/icons-material/LocationOn"; // Brings a module or named value into this file so the code can use it.
-import FinishedOrders from "./FinishedOrders"; // Brings a module or named value into this file so the code can use it.
-import PausedOrders from "./PausedOrders"; // Brings a module or named value into this file so the code can use it.
-import ProcessOrders from "./ProcessOrders"; // Brings a module or named value into this file so the code can use it.
-import "../../../css/Order.css"; // Brings a module or named value into this file so the code can use it.
+import { useState, SyntheticEvent, useEffect } from "react";
+import { Container, Stack, Box } from "@mui/material";
+import Tabs from "@mui/material/Tabs";
+import Tab from "@mui/material/Tab";
+import TabContext from "@mui/lab/TabContext";
+import LocationOnIcon from "@mui/icons-material/LocationOn";
+import PausedOrders from "./PausedOrders";
+import ProcessOrders from "./ProcessOrders";
+import FinishedOrders from "./FinishedOrders";
+import { useDispatch, useSelector } from "react-redux";
+import { Dispatch } from "@reduxjs/toolkit";
+import { setPausedOrders, setProcessOrders, setFinishedOrders } from "./slice";
+import "../../../css/Order.css";
+import { Order, OrderInquiry } from "../../../lib/types/orders";
+import { OrderStatus } from "../../../lib/enums/order_enum";
+import OrderService from "../../services/OrderService";
+import { useGlobals } from "../../hooks/useGlobals";
 
-type OrderStatus = "paused" | "process" | "finished"; // Defines order status, a named data shape or group of allowed values.
+const actionDispatch = (dispatch: Dispatch) => ({
+  setPausedOrders: (data: Order[]) => dispatch(setPausedOrders(data)),
+  setProcessOrders: (data: Order[]) => dispatch(setProcessOrders(data)),
+  setFinishedOrders: (data: Order[]) => dispatch(setFinishedOrders(data)),
+});
+export default function OrdersPage() {
+  const { orderBuilder } = useGlobals();
+  const [value, setValue] = useState("1");
 
-export default function OrdersPage() { // Makes this the main value other files receive when they import this file.
-  const [status, setStatus] = useState<OrderStatus>("paused"); // Stores a React value and the function that updates it; changing it redraws the screen.
+  const { setPausedOrders, setProcessOrders, setFinishedOrders } =
+    actionDispatch(useDispatch());
 
-  return ( // Sends this value back to the function caller.
-    <main /* Creates main for this part of the page. */ className="orders-page" /* Applies the CSS class used to style this element. */>
-      <Container /* Centers content within a page width. */ className="orders-page-container" /* Applies the CSS class used to style this element. */>
-        <section /* Creates section for this part of the page. */ className="orders-main-column" /* Applies the CSS class used to style this element. */ aria-label="Your orders" /* Gives assistive technology a clear name for this control. */>
-          <Tabs /* Creates tabs for this part of the page. */
-            value={status} /* Sets the value shown or submitted by this control. */
-            onChange={(_, nextStatus: OrderStatus) => setStatus(nextStatus)} /* Runs this handler when the input changes. */
-            className="orders-tabs" /* Applies the CSS class used to style this element. */
-            aria-label="Order status" /* Gives assistive technology a clear name for this control. */
-          >
-            <Tab /* Creates tab for this part of the page. */ value="paused" /* Sets the value shown or submitted by this control. */ label="Paused Order" /* Sets the text shown for this input. */ />
-            <Tab /* Creates tab for this part of the page. */ value="process" /* Sets the value shown or submitted by this control. */ label="Process Order" /* Sets the text shown for this input. */ />
-            <Tab /* Creates tab for this part of the page. */ value="finished" /* Sets the value shown or submitted by this control. */ label="Finished Orders" /* Sets the text shown for this input. */ />
-          </Tabs /* Closes tabs after its child content. */>
+  const [orderinquiry, setOrderInquiry] = useState<OrderInquiry>({
+    page: 1,
+    limit: 5,
+    orderStatus: OrderStatus.PAUSE,
+  });
 
-          <Box /* Creates a styled layout container. */ className="orders-content" /* Applies the CSS class used to style this element. */ role="tabpanel" /* Describes the element type for assistive technology. */ id={`${status}-orders-panel`} /* Gives the element a unique identifier. */>
-            {status === "paused" && <PausedOrders /* Creates paused orders for this part of the page. */ />}
-            {status === "process" && <ProcessOrders /* Creates process orders for this part of the page. */ />}
-            {status === "finished" && <FinishedOrders /* Creates finished orders for this part of the page. */ />}
-          </Box /* Closes box after its child content. */>
-        </section /* Closes section after its child content. */>
+  useEffect(() => {
+    const order = new OrderService();
+    order
+      .getMyOrders({ ...orderinquiry, orderStatus: OrderStatus.PAUSE })
+      .then((data) => setPausedOrders(data))
+      .catch((err) => console.log(err));
 
-        <aside /* Creates aside for this part of the page. */ className="orders-sidebar" /* Applies the CSS class used to style this element. */ aria-label="Account and payment details" /* Gives assistive technology a clear name for this control. */>
-          <section /* Creates section for this part of the page. */ className="orders-profile-card" /* Applies the CSS class used to style this element. */>
-            <div /* Groups page content. */ className="orders-profile-summary" /* Applies the CSS class used to style this element. */>
-              <img /* Shows an image. */ className="orders-avatar" /* Applies the CSS class used to style this element. */ src="/img/justin.webp" /* Chooses the image source. */ alt="Justin" /* Describes the image for screen readers. */ />
-              <strong /* Creates strong for this part of the page. */>Justin {/* Shows this text to the user: Justin */}</strong /* Closes strong after its child content. */>
-              <span /* Groups a short piece of text. */>User {/* Shows this text to the user: User */}</span /* Closes span after its child content. */>
-            </div /* Closes div after its child content. */>
-            <div /* Groups page content. */ className="orders-address" /* Applies the CSS class used to style this element. */>
-              <LocationOnIcon /* Creates location on icon for this part of the page. */ aria-hidden="true" /* Sets aria hidden for this component. */ />
-              <span /* Groups a short piece of text. */>South Korea, Busan {/* Shows this text to the user: South Korea, Busan */}</span /* Closes span after its child content. */>
-            </div /* Closes div after its child content. */>
-          </section /* Closes section after its child content. */>
+    order
+      .getMyOrders({ ...orderinquiry, orderStatus: OrderStatus.PROCESS })
+      .then((data) => setProcessOrders(data))
+      .catch((err) => console.log(err));
 
-          <section /* Creates section for this part of the page. */ className="orders-payment-card" /* Applies the CSS class used to style this element. */ aria-label="Saved payment method" /* Gives assistive technology a clear name for this control. */>
-            <div /* Groups page content. */ className="payment-fields" /* Applies the CSS class used to style this element. */>
-              <div /* Groups page content. */ className="payment-field payment-field-wide" /* Applies the CSS class used to style this element. */>Card number: **** 4090 2002 7495 {/* Shows this text to the user: Card number: **** 4090 2002 7495 */}</div /* Closes div after its child content. */>
-              <div /* Groups page content. */ className="payment-field" /* Applies the CSS class used to style this element. */>07 / 24 {/* Shows this text to the user: 07 / 24 */}</div /* Closes div after its child content. */>
-              <div /* Groups page content. */ className="payment-field" /* Applies the CSS class used to style this element. */>CVV: 010 {/* Shows this text to the user: CVV: 010 */}</div /* Closes div after its child content. */>
-              <div /* Groups page content. */ className="payment-field payment-field-wide" /* Applies the CSS class used to style this element. */>Justin Robertson {/* Shows this text to the user: Justin Robertson */}</div /* Closes div after its child content. */>
-            </div /* Closes div after its child content. */>
-            <div /* Groups page content. */ className="payment-logos" /* Applies the CSS class used to style this element. */ aria-label="Accepted payment methods" /* Gives assistive technology a clear name for this control. */>
-              <img /* Shows an image. */ src="/icons/western-card.svg" /* Chooses the image source. */ alt="Western Union" /* Describes the image for screen readers. */ />
-              <img /* Shows an image. */ src="/icons/master-card.svg" /* Chooses the image source. */ alt="Mastercard" /* Describes the image for screen readers. */ />
-              <img /* Shows an image. */ src="/icons/paypal-card.svg" /* Chooses the image source. */ alt="PayPal" /* Describes the image for screen readers. */ />
-              <img /* Shows an image. */ src="/icons/visa-card.svg" /* Chooses the image source. */ alt="Visa" /* Describes the image for screen readers. */ />
-            </div /* Closes div after its child content. */>
-          </section /* Closes section after its child content. */>
-        </aside /* Closes aside after its child content. */>
-      </Container /* Closes container after its child content. */>
-    </main /* Closes main after its child content. */>
-  ); // Closes the current expression or group.
-} // Closes the current function, condition, or object.
+    order
+      .getMyOrders({ ...orderinquiry, orderStatus: OrderStatus.FINISH })
+      .then((data) => setFinishedOrders(data))
+      .catch((err) => console.log(err));
+  }, [orderinquiry, orderBuilder]);
+
+  /**Handlers */
+
+  const handleChange = (e: SyntheticEvent, newValue: string) => {
+    setValue(newValue);
+  };
+
+  return (
+    <div className={"order-page"}>
+      <Container className={"order-container"}>
+        {/* LEFT: TABS + ORDERS */}
+        <Stack className={"order-left"}>
+          <TabContext value={value}>
+            <Box className={"order-nav-frame"}>
+              <Box sx={{ borderBottom: 1, borderColor: "divider" }}>
+                <Tabs
+                  value={value}
+                  onChange={handleChange}
+                  aria-label={"basic tabs example"}
+                  className={"table_list"}
+                >
+                  <Tab label={"PAUSED ORDERS"} value={"1"} />
+                  <Tab label={"PROCESS ORDERS"} value={"2"} />
+                  <Tab label={"FINISHED ORDERS"} value={"3"} />
+                </Tabs>
+              </Box>
+            </Box>
+            <Stack className={"order-main-content"}>
+              <PausedOrders setValue={setValue} />
+              <ProcessOrders setValue={setValue} />
+              <FinishedOrders />
+            </Stack>
+          </TabContext>
+        </Stack>
+
+        {/* RIGHT: MEMBER + PAYMENT */}
+        <Stack className={"order-right"}>
+          <Box className={"order-info-box"}>
+            <Box className={"member-box"}>
+              <div className={"order-user-img"}>
+                <img
+                  src={"/icons/default-user.svg"}
+                  className={"order-user-avatar"}
+                  alt={"user"}
+                />
+                <div className={"order-user-icon-box"}>
+                  <img
+                    src={"/icons/user-badge.svg"}
+                    className={"order-user-prof-img"}
+                    alt={"badge"}
+                  />
+                </div>
+              </div>
+              <span className={"order-user-name"}>Martin</span>
+              <span className={"order-user-prof"}>User</span>
+            </Box>
+            <Box className={"liner"}></Box>
+            <Box className={"order-user-address"}>
+              <LocationOnIcon className={"location-icon"} />
+              <div className={"spec-address-txt"}>Do not exist</div>
+            </Box>
+          </Box>
+
+          <Box className={"order-payment-box"}>
+            <input
+              type={"text"}
+              name={"cardNumber"}
+              placeholder={"Card number : **** 4090 2002 7495"}
+              className={"card-input"}
+            />
+            <div className={"card-half-box"}>
+              <input
+                type={"text"}
+                name={"cardPeriod"}
+                placeholder={"07 / 24"}
+                className={"card-half-input"}
+              />
+              <input
+                type={"text"}
+                name={"cardCVV"}
+                placeholder={"CVV : 010"}
+                className={"card-half-input"}
+              />
+            </div>
+            <input
+              type={"text"}
+              name={"cardCreator"}
+              placeholder={"Justin Robertson"}
+              className={"card-input"}
+            />
+            <div className={"cards-box"}>
+              <img src={"/icons/western-card.svg"} alt={"western union"} />
+              <img src={"/icons/master-card.svg"} alt={"master card"} />
+              <img src={"/icons/paypal-card.svg"} alt={"paypal"} />
+              <img src={"/icons/visa-card.svg"} alt={"visa"} />
+            </div>
+          </Box>
+        </Stack>
+      </Container>
+    </div>
+  );
+}
