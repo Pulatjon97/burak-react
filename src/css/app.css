@@ -1,39 +1,39 @@
-.App {
-  text-align: center;
-}
+.App { /* Styles matching .App. */
+  text-align: center; /* Sets text align to center. */
+} /* Ends the current style rule. */
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+.App-logo { /* Styles matching .App-logo. */
+  height: 40vmin; /* Sets the height to 40vmin. */
+  pointer-events: none; /* Sets pointer events to none. */
+} /* Ends the current style rule. */
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-float infinite 3s ease-in-out;
-  }
-}
+@media (prefers-reduced-motion: no-preference) { /* Applies the styles below under this rule. */
+  .App-logo { /* Styles matching .App-logo. */
+    animation: App-logo-float infinite 3s ease-in-out; /* Sets animation to App-logo-float infinite 3s ease-in-out. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
-.App-header {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center; 
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-}
+.App-header { /* Styles matching .App-header. */
+  min-height: 100vh; /* Sets min height to 100vh. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center;  /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  font-size: calc(10px + 2vmin); /* Sets font size to calc(10px + 2vmin). */
+} /* Ends the current style rule. */
 
-.App-link {
-  color: rgb(112, 76, 182);
-}
+.App-link { /* Styles matching .App-link. */
+  color: rgb(112, 76, 182); /* Sets the text color to rgb(112, 76, 182). */
+} /* Ends the current style rule. */
 
-@keyframes App-logo-float {
-  0% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(10px);
-  }
-  100% {
-    transform: translateY(0px);
-  }
-}
+@keyframes App-logo-float { /* Applies the styles below under this rule. */
+  0% { /* Styles matching 0%. */
+    transform: translateY(0); /* Moves or scales the element to translateY(0). */
+  } /* Ends the current style rule. */
+  50% { /* Styles matching 50%. */
+    transform: translateY(10px); /* Moves or scales the element to translateY(10px). */
+  } /* Ends the current style rule. */
+  100% { /* Styles matching 100%. */
+    transform: translateY(0px); /* Moves or scales the element to translateY(0px). */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */

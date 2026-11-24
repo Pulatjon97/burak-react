@@ -1,13 +1,13 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+body { /* Styles matching body. */
+  margin: 0; /* Sets space outside the element to 0. */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', /* Sets font family to -apple-system, BlinkMacSystemFont, 'Segoe UI'. */
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
+  -webkit-font-smoothing: antialiased; /* Sets  webkit font smoothing to antialiased. */
+  -moz-osx-font-smoothing: grayscale; /* Sets  moz osx font smoothing to grayscale. */
+} /* Ends the current style rule. */
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+code { /* Styles matching code. */
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', /* Sets font family to source-code-pro, Menlo, Monaco, Consolas, 'Co. */
     monospace;
-}
+} /* Ends the current style rule. */

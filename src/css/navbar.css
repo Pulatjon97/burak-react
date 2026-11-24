@@ -1,373 +1,373 @@
-.home-navbar {
-  width: 100%;
-  height: 773px;
-  display: flex;
-  background: url("/public/img/banner.webp");
-  background-size: cover;
-}
+.home-navbar { /* Styles matching .home-navbar. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 773px; /* Sets the height to 773px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  background: url("/public/img/banner.webp"); /* Sets the background to url("/public/img/banner.webp"). */
+  background-size: cover; /* Sets background size to cover. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container {
-  margin-top: 55px;
-  height: 642px;
-}
+.home-navbar .navbar-container { /* Styles matching .home-navbar .navbar-container. */
+  margin-top: 55px; /* Sets margin top to 55px. */
+  height: 642px; /* Sets the height to 642px. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .menu {
-  height: 50px;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-}
+.home-navbar .navbar-container .menu { /* Styles matching .home-navbar .navbar-container .menu. */
+  height: 50px; /* Sets the height to 50px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .menu .brand-logo {
-  width: 125px;
-  height: 30px;
-}
+.home-navbar .navbar-container .menu .brand-logo { /* Styles matching .home-navbar .navbar-container .menu .brand-l. */
+  width: 125px; /* Sets the width to 125px. */
+  height: 30px; /* Sets the height to 30px. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .menu .links {
-  min-width: 700px;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-}
+.home-navbar .navbar-container .menu .links { /* Styles matching .home-navbar .navbar-container .menu .links. */
+  min-width: 700px; /* Sets min width to 700px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .menu .links .login-button {
-  background: #3776cc;
-  color: #f8f8ff;
-}
+.home-navbar .navbar-container .menu .links .login-button { /* Styles matching .home-navbar .navbar-container .menu .links .. */
+  background: #3776cc; /* Sets the background to #3776cc. */
+  color: #f8f8ff; /* Sets the text color to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .menu .user-avatar {
-  width: 50px;
-  height: 50px;
-  border-radius: 24px;
-}
+.home-navbar .navbar-container .menu .user-avatar { /* Styles matching .home-navbar .navbar-container .menu .user-av. */
+  width: 50px; /* Sets the width to 50px. */
+  height: 50px; /* Sets the height to 50px. */
+  border-radius: 24px; /* Sets border radius to 24px. */
+} /* Ends the current style rule. */
 
-.home-navbar a {
-  text-decoration: none;
-}
+.home-navbar a { /* Styles matching .home-navbar a. */
+  text-decoration: none; /* Sets text decoration to none. */
+} /* Ends the current style rule. */
 
-.home-navbar .hover-line a {
-  color: #f8f8ff;
-  z-index: 100;
-}
+.home-navbar .hover-line a { /* Styles matching .home-navbar .hover-line a. */
+  color: #f8f8ff; /* Sets the text color to #f8f8ff. */
+  z-index: 100; /* Sets z index to 100. */
+} /* Ends the current style rule. */
 
-.home-navbar .underline {
-  display: block;
-  content: "";
-  border-bottom: solid 2px #d7b686;
-}
+.home-navbar .underline { /* Styles matching .home-navbar .underline. */
+  display: block; /* Chooses the layout mode to block. */
+  content: ""; /* Sets content to "". */
+  border-bottom: solid 2px #d7b686; /* Sets border bottom to solid 2px #d7b686. */
+} /* Ends the current style rule. */
 
-.home-navbar .hover-line:after {
-  display: block;
-  content: "";
-  border-bottom: solid 2px #d7b686;
-  transform: scaleX(0);
-  transition: transform 250ms ease-in-out;
-}
+.home-navbar .hover-line:after { /* Styles matching .home-navbar .hover-line:after. */
+  display: block; /* Chooses the layout mode to block. */
+  content: ""; /* Sets content to "". */
+  border-bottom: solid 2px #d7b686; /* Sets border bottom to solid 2px #d7b686. */
+  transform: scaleX(0); /* Moves or scales the element to scaleX(0). */
+  transition: transform 250ms ease-in-out; /* Animates style changes to transform 250ms ease-in-out. */
+} /* Ends the current style rule. */
 
-.home-navbar .hover-line:hover:after {
-  transform: scaleX(1);
-}
+.home-navbar .hover-line:hover:after { /* Styles matching .home-navbar .hover-line:hover:after. */
+  transform: scaleX(1); /* Moves or scales the element to scaleX(1). */
+} /* Ends the current style rule. */
 
-.home-navbar div.hover-line:after {
-  transform-origin: 0% 50%;
-}
+.home-navbar div.hover-line:after { /* Styles matching .home-navbar div.hover-line:after. */
+  transform-origin: 0% 50%; /* Sets transform origin to 0% 50%. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .header-frame {
-  margin-top: 142px;
-  height: 462px;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-}
+.home-navbar .navbar-container .header-frame { /* Styles matching .home-navbar .navbar-container .header-frame. */
+  margin-top: 142px; /* Sets margin top to 142px. */
+  height: 462px; /* Sets the height to 462px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .header-frame .detail {
-  width: 510px;
-  display: flex;
-  flex-direction: column;
-}
+.home-navbar .navbar-container .header-frame .detail { /* Styles matching .home-navbar .navbar-container .header-frame . */
+  width: 510px; /* Sets the width to 510px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .header-frame .detail .head-main-txt {
-  width: 450px;
-  height: 150px;
-  font-family: "Roboto Serif";
-  font-size: 50px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: normal;
-  letter-spacing: -0.75px;
-  color: #f8f8ff;
-}
+.home-navbar .navbar-container .header-frame .detail .head-main-txt { /* Styles matching .home-navbar .navbar-container .header-frame . */
+  width: 450px; /* Sets the width to 450px. */
+  height: 150px; /* Sets the height to 150px. */
+  font-family: "Roboto Serif"; /* Sets font family to "Roboto Serif". */
+  font-size: 50px; /* Sets font size to 50px. */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 500; /* Sets font weight to 500. */
+  line-height: normal; /* Sets line height to normal. */
+  letter-spacing: -0.75px; /* Sets letter spacing to -0.75px. */
+  color: #f8f8ff; /* Sets the text color to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .header-frame .detail .wel-txt {
-  width: 510px;
-  height: 42px;
-  font-family: "Roboto Serif";
-  font-size: 36px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
-  letter-spacing: -0.54px;
-  color: #d7b686;
-}
+.home-navbar .navbar-container .header-frame .detail .wel-txt { /* Styles matching .home-navbar .navbar-container .header-frame . */
+  width: 510px; /* Sets the width to 510px. */
+  height: 42px; /* Sets the height to 42px. */
+  font-family: "Roboto Serif"; /* Sets font family to "Roboto Serif". */
+  font-size: 36px; /* Sets font size to 36px. */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  line-height: normal; /* Sets line height to normal. */
+  letter-spacing: -0.54px; /* Sets letter spacing to -0.54px. */
+  color: #d7b686; /* Sets the text color to #d7b686. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .header-frame .detail .service-txt {
-  margin-top: 23px;
-  width: 153px;
-  height: 23px;
-  font-family: "Roboto Serif";
-  font-size: 20px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
-  letter-spacing: -0.3px;
-  color: #d5d5d5;
-}
+.home-navbar .navbar-container .header-frame .detail .service-txt { /* Styles matching .home-navbar .navbar-container .header-frame . */
+  margin-top: 23px; /* Sets margin top to 23px. */
+  width: 153px; /* Sets the width to 153px. */
+  height: 23px; /* Sets the height to 23px. */
+  font-family: "Roboto Serif"; /* Sets font family to "Roboto Serif". */
+  font-size: 20px; /* Sets font size to 20px. */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  line-height: normal; /* Sets line height to normal. */
+  letter-spacing: -0.3px; /* Sets letter spacing to -0.3px. */
+  color: #d5d5d5; /* Sets the text color to #d5d5d5. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .detail .signup {
-  margin-top: 73px;
-}
+.home-navbar .navbar-container .detail .signup { /* Styles matching .home-navbar .navbar-container .detail .signu. */
+  margin-top: 73px; /* Sets margin top to 73px. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .detail .signup .signup-button {
-  width: 210px;
-  height: 60px;
-  border-radius: 4px;
-  background: #1976d2;
-  text-align: center;
-  font-family: Poppins;
-  font-size: 17px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
-  color: #f8f8ff;
-}
+.home-navbar .navbar-container .detail .signup .signup-button { /* Styles matching .home-navbar .navbar-container .detail .signu. */
+  width: 210px; /* Sets the width to 210px. */
+  height: 60px; /* Sets the height to 60px. */
+  border-radius: 4px; /* Sets border radius to 4px. */
+  background: #1976d2; /* Sets the background to #1976d2. */
+  text-align: center; /* Sets text align to center. */
+  font-family: Poppins; /* Sets font family to Poppins. */
+  font-size: 17px; /* Sets font size to 17px. */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  line-height: normal; /* Sets line height to normal. */
+  color: #f8f8ff; /* Sets the text color to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .logo-frame {
-  margin-top: 43px;
-  width: 690px;
-  height: 419px;
-}
+.home-navbar .navbar-container .logo-frame { /* Styles matching .home-navbar .navbar-container .logo-frame. */
+  margin-top: 43px; /* Sets margin top to 43px. */
+  width: 690px; /* Sets the width to 690px. */
+  height: 419px; /* Sets the height to 419px. */
+} /* Ends the current style rule. */
 
-.home-navbar .navbar-container .logo-frame .logo-img {
-  width: 100%;
-  height: 100%;
-  background: url(/public/img/logo.webp);
-  background-size: contain;
-  background-repeat: no-repeat;
-  filter: invert(25%);
-}
+.home-navbar .navbar-container .logo-frame .logo-img { /* Styles matching .home-navbar .navbar-container .logo-frame .l. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  background: url(/public/img/logo.webp); /* Sets the background to url(/public/img/logo.webp). */
+  background-size: contain; /* Sets background size to contain. */
+  background-repeat: no-repeat; /* Sets background repeat to no-repeat. */
+  filter: invert(25%); /* Sets filter to invert(25%). */
+} /* Ends the current style rule. */
 
 
 /* Other-Navbar */
 
-.other-navbar {
-  width: 100%;
-  height: 400px;
-  display: flex;
-  background: url("/public/img/banner.webp");
-  background-size: cover;
-}
+.other-navbar { /* Styles matching .other-navbar. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 400px; /* Sets the height to 400px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  background: url("/public/img/banner.webp"); /* Sets the background to url("/public/img/banner.webp"). */
+  background-size: cover; /* Sets background size to cover. */
+} /* Ends the current style rule. */
 
-.other-navbar .navbar-container {
-  margin-top: 55px;
-}
+.other-navbar .navbar-container { /* Styles matching .other-navbar .navbar-container. */
+  margin-top: 55px; /* Sets margin top to 55px. */
+} /* Ends the current style rule. */
 
-.other-navbar .navbar-container .menu {
-  height: 50px;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-}
+.other-navbar .navbar-container .menu { /* Styles matching .other-navbar .navbar-container .menu. */
+  height: 50px; /* Sets the height to 50px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.other-navbar .navbar-container .menu .brand-logo {
-  width: 125px;
-  height: 30px;
-}
+.other-navbar .navbar-container .menu .brand-logo { /* Styles matching .other-navbar .navbar-container .menu .brand-. */
+  width: 125px; /* Sets the width to 125px. */
+  height: 30px; /* Sets the height to 30px. */
+} /* Ends the current style rule. */
 
-.other-navbar .navbar-container .menu .links {
-  min-width: 700px;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-}
+.other-navbar .navbar-container .menu .links { /* Styles matching .other-navbar .navbar-container .menu .links. */
+  min-width: 700px; /* Sets min width to 700px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.other-navbar .navbar-container .menu .links .login-button {
-  background: #3776cc;
-  color: #f8f8ff;
-}
+.other-navbar .navbar-container .menu .links .login-button { /* Styles matching .other-navbar .navbar-container .menu .links . */
+  background: #3776cc; /* Sets the background to #3776cc. */
+  color: #f8f8ff; /* Sets the text color to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.other-navbar .navbar-container .menu .user-avatar {
-  width: 50px;
-  height: 50px;
-  border-radius: 24px;
-}
+.other-navbar .navbar-container .menu .user-avatar { /* Styles matching .other-navbar .navbar-container .menu .user-a. */
+  width: 50px; /* Sets the width to 50px. */
+  height: 50px; /* Sets the height to 50px. */
+  border-radius: 24px; /* Sets border radius to 24px. */
+} /* Ends the current style rule. */
 
-.other-navbar a {
-  text-decoration: none;
-}
+.other-navbar a { /* Styles matching .other-navbar a. */
+  text-decoration: none; /* Sets text decoration to none. */
+} /* Ends the current style rule. */
 
-.other-navbar .hover-line a {
-  color: #f8f8ff;
-  z-index: 100;
-}
+.other-navbar .hover-line a { /* Styles matching .other-navbar .hover-line a. */
+  color: #f8f8ff; /* Sets the text color to #f8f8ff. */
+  z-index: 100; /* Sets z index to 100. */
+} /* Ends the current style rule. */
 
-.other-navbar .underline {
-  display: block;
-  content: "";
-  border-bottom: solid 2px #d7b686;
-}
+.other-navbar .underline { /* Styles matching .other-navbar .underline. */
+  display: block; /* Chooses the layout mode to block. */
+  content: ""; /* Sets content to "". */
+  border-bottom: solid 2px #d7b686; /* Sets border bottom to solid 2px #d7b686. */
+} /* Ends the current style rule. */
 
-.other-navbar .hover-line:after {
-  display: block;
-  content: "";
-  border-bottom: solid 2px #d7b686;
-  transform: scaleX(0);
-  transition: transform 250ms ease-in-out;
-}
+.other-navbar .hover-line:after { /* Styles matching .other-navbar .hover-line:after. */
+  display: block; /* Chooses the layout mode to block. */
+  content: ""; /* Sets content to "". */
+  border-bottom: solid 2px #d7b686; /* Sets border bottom to solid 2px #d7b686. */
+  transform: scaleX(0); /* Moves or scales the element to scaleX(0). */
+  transition: transform 250ms ease-in-out; /* Animates style changes to transform 250ms ease-in-out. */
+} /* Ends the current style rule. */
 
-.other-navbar .hover-line:hover:after {
-  transform: scaleX(1);
-}
+.other-navbar .hover-line:hover:after { /* Styles matching .other-navbar .hover-line:hover:after. */
+  transform: scaleX(1); /* Moves or scales the element to scaleX(1). */
+} /* Ends the current style rule. */
 
-.other-navbar div.hover-line:after {
-  transform-origin: 0% 50%;
-}
+.other-navbar div.hover-line:after { /* Styles matching .other-navbar div.hover-line:after. */
+  transform-origin: 0% 50%; /* Sets transform origin to 0% 50%. */
+} /* Ends the current style rule. */
 
 
 /* BASKET */
 
-.basket-frame {
-  position: relative;
-  padding: 10px 4px 0px 4px;
-  width: 450px;
-  height: auto;
-  display: flex;
-  flex-direction: column;
-  background: #f8f8ff;
-  border-radius: 16px;
-}
+.basket-frame { /* Styles matching .basket-frame. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  padding: 10px 4px 0px 4px; /* Sets space inside the element to 10px 4px 0px 4px. */
+  width: 450px; /* Sets the width to 450px. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  border-radius: 16px; /* Sets border radius to 16px. */
+} /* Ends the current style rule. */
 
-.basket-frame .all-check-box {
-  padding: 0px 6px;
-  width: 100%;
-  height: 35px;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  background: #d7b586;
-  border-width: 1px 0px;
-  border-style: solid;
-  border-color: #343434;
-}
+.basket-frame .all-check-box { /* Styles matching .basket-frame .all-check-box. */
+  padding: 0px 6px; /* Sets space inside the element to 0px 6px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 35px; /* Sets the height to 35px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  align-items: center; /* Sets align items to center. */
+  background: #d7b586; /* Sets the background to #d7b586. */
+  border-width: 1px 0px; /* Sets border width to 1px 0px. */
+  border-style: solid; /* Sets border style to solid. */
+  border-color: #343434; /* Sets border color to #343434. */
+} /* Ends the current style rule. */
 
-.basket-frame .basket-info-box {
-  position: relative;
-  margin-top: 6px;
-  width: 100%;
-  height: auto;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
+.basket-frame .basket-info-box { /* Styles matching .basket-frame .basket-info-box. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  margin-top: 6px; /* Sets margin top to 6px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.basket-info-box .product-img {
-  width: 60px;
-  height: 60px;
-  filter: drop-shadow(0px 0px 4px rgba(0, 0, 0, 0.25));
-  border-radius: 29px;
-}
+.basket-info-box .product-img { /* Styles matching .basket-info-box .product-img. */
+  width: 60px; /* Sets the width to 60px. */
+  height: 60px; /* Sets the height to 60px. */
+  filter: drop-shadow(0px 0px 4px rgba(0, 0, 0, 0.25)); /* Sets filter to drop-shadow(0px 0px 4px rgba(0, 0, 0, 0.25)). */
+  border-radius: 29px; /* Sets border radius to 29px. */
+} /* Ends the current style rule. */
 
-.basket-info-box .product-name {
-  margin-left: 11px;
-  width: 185px;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 20px;
-  line-height: 30px;
-  color: #000000;
-}
+.basket-info-box .product-name { /* Styles matching .basket-info-box .product-name. */
+  margin-left: 11px; /* Sets margin left to 11px. */
+  width: 185px; /* Sets the width to 185px. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 20px; /* Sets font size to 20px. */
+  line-height: 30px; /* Sets line height to 30px. */
+  color: #000000; /* Sets the text color to #000000. */
+} /* Ends the current style rule. */
 
-.basket-info-box .product-price {
-  width: 80px;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 600;
-  font-size: 15px;
-  line-height: 22px;
-  color: #ae0000;
-}
+.basket-info-box .product-price { /* Styles matching .basket-info-box .product-price. */
+  width: 80px; /* Sets the width to 80px. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 600; /* Sets font weight to 600. */
+  font-size: 15px; /* Sets font size to 15px. */
+  line-height: 22px; /* Sets line height to 22px. */
+  color: #ae0000; /* Sets the text color to #ae0000. */
+} /* Ends the current style rule. */
 
 .basket-info-box
-  .css-11u53oe-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
-  padding: 6.5px 14px;
-}
+  .css-11u53oe-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input { /* Styles matching .css-11u53oe-MuiSelect-select-MuiInputBase-in. */
+  padding: 6.5px 14px; /* Sets space inside the element to 6.5px 14px. */
+} /* Ends the current style rule. */
 
-.basket-info-box .css-ece9u5 {
-  min-width: 72px;
-}
+.basket-info-box .css-ece9u5 { /* Styles matching .basket-info-box .css-ece9u5. */
+  min-width: 72px; /* Sets min width to 72px. */
+} /* Ends the current style rule. */
 
-.basket-frame .cancel-btn {
-  position: absolute;
-  top: 33%;
-  right: 2%;
-  cursor: pointer;
-}
+.basket-frame .cancel-btn { /* Styles matching .basket-frame .cancel-btn. */
+  position: absolute; /* Chooses how the element is positioned to absolute. */
+  top: 33%; /* Sets top to 33%. */
+  right: 2%; /* Sets right to 2%. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+} /* Ends the current style rule. */
 
-.basket-frame .basket-order {
-  margin-top: 10px;
-  width: 100%;
-  height: 64px;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-evenly;
-  align-items: center;
-  border-top: 1px solid rgba(0, 0, 0, 0.5);
-}
+.basket-frame .basket-order { /* Styles matching .basket-frame .basket-order. */
+  margin-top: 10px; /* Sets margin top to 10px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 64px; /* Sets the height to 64px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-evenly; /* Sets justify content to space-evenly. */
+  align-items: center; /* Sets align items to center. */
+  border-top: 1px solid rgba(0, 0, 0, 0.5); /* Sets border top to 1px solid rgba(0, 0, 0, 0.5). */
+} /* Ends the current style rule. */
 
-.basket-order .price {
-  width: 200px;
-  display: flex;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 20px;
-  line-height: 30px;
-  color: #000000;
-}
+.basket-order .price { /* Styles matching .basket-order .price. */
+  width: 200px; /* Sets the width to 200px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 20px; /* Sets font size to 20px. */
+  line-height: 30px; /* Sets line height to 30px. */
+  color: #000000; /* Sets the text color to #000000. */
+} /* Ends the current style rule. */
 
-.basket-frame .orders-wrapper {
-  position: relative;
-  overflow: hidden;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  overflow-y: scroll;
-}
+.basket-frame .orders-wrapper { /* Styles matching .basket-frame .orders-wrapper. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  overflow-y: scroll; /* Sets overflow y to scroll. */
+} /* Ends the current style rule. */
 
-.basket-frame .orders-wrapper::-webkit-scrollbar {
-  width: 10px;
-}
+.basket-frame .orders-wrapper::-webkit-scrollbar { /* Styles matching .basket-frame .orders-wrapper::-webkit-scroll. */
+  width: 10px; /* Sets the width to 10px. */
+} /* Ends the current style rule. */
 
-.basket-frame .orders-wrapper::-webkit-scrollbar-thumb {
-  background-color: #888;
-  border-radius: 5px;
-}
+.basket-frame .orders-wrapper::-webkit-scrollbar-thumb { /* Styles matching .basket-frame .orders-wrapper::-webkit-scroll. */
+  background-color: #888; /* Sets background color to #888. */
+  border-radius: 5px; /* Sets border radius to 5px. */
+} /* Ends the current style rule. */
 
-.basket-frame .orders-wrapper::-webkit-scrollbar-track {
-  background: #f1f1f1;
-}
+.basket-frame .orders-wrapper::-webkit-scrollbar-track { /* Styles matching .basket-frame .orders-wrapper::-webkit-scroll. */
+  background: #f1f1f1; /* Sets the background to #f1f1f1. */
+} /* Ends the current style rule. */
 
-.basket-frame .orders-main-wrapper {
-  position: relative;
-  overflow: hidden;
-  margin-top: 10px;
-  width: 100%;
-  height: 260px;
-  display: flex;
-  flex-direction: column;
-}
+.basket-frame .orders-main-wrapper { /* Styles matching .basket-frame .orders-main-wrapper. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  margin-top: 10px; /* Sets margin top to 10px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 260px; /* Sets the height to 260px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */

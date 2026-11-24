@@ -1,341 +1,341 @@
-.orders-page {
-  box-sizing: border-box;
-  min-height: 690px;
-  padding: 28px 20px 64px;
-  background: #f8f8ff;
-}
+.orders-page { /* Styles matching .orders-page. */
+  box-sizing: border-box; /* Sets box sizing to border-box. */
+  min-height: 690px; /* Sets min height to 690px. */
+  padding: 28px 20px 64px; /* Sets space inside the element to 28px 20px 64px. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+} /* Ends the current style rule. */
 
 .orders-page,
-.orders-page * {
-  box-sizing: border-box;
-}
+.orders-page * { /* Styles matching .orders-page *. */
+  box-sizing: border-box; /* Sets box sizing to border-box. */
+} /* Ends the current style rule. */
 
-.orders-page-container.MuiContainer-root {
-  display: grid;
-  grid-template-columns: minmax(0, 530px) 240px;
-  align-items: start;
-  gap: 34px;
-  max-width: 850px;
-  padding: 0;
-}
+.orders-page-container.MuiContainer-root { /* Styles matching .orders-page-container.MuiContainer-root. */
+  display: grid; /* Chooses the layout mode to grid. */
+  grid-template-columns: minmax(0, 530px) 240px; /* Sets grid template columns to minmax(0, 530px) 240px. */
+  align-items: start; /* Sets align items to start. */
+  gap: 34px; /* Sets space between children to 34px. */
+  max-width: 850px; /* Sets max width to 850px. */
+  padding: 0; /* Sets space inside the element to 0. */
+} /* Ends the current style rule. */
 
-.orders-main-column {
-  min-width: 0;
-}
+.orders-main-column { /* Styles matching .orders-main-column. */
+  min-width: 0; /* Sets min width to 0. */
+} /* Ends the current style rule. */
 
-.orders-tabs.MuiTabs-root {
-  min-height: 36px;
-  border-bottom: 1px solid #dedee4;
-}
+.orders-tabs.MuiTabs-root { /* Styles matching .orders-tabs.MuiTabs-root. */
+  min-height: 36px; /* Sets min height to 36px. */
+  border-bottom: 1px solid #dedee4; /* Sets border bottom to 1px solid #dedee4. */
+} /* Ends the current style rule. */
 
-.orders-tabs .MuiTabs-indicator {
-  height: 2px;
-  background: #343434;
-}
+.orders-tabs .MuiTabs-indicator { /* Styles matching .orders-tabs .MuiTabs-indicator. */
+  height: 2px; /* Sets the height to 2px. */
+  background: #343434; /* Sets the background to #343434. */
+} /* Ends the current style rule. */
 
-.orders-tabs .MuiTab-root {
-  min-width: 0;
-  min-height: 36px;
-  padding: 0 12px 8px;
-  color: #d7b686;
-  font-family: "Poppins", sans-serif;
-  font-size: 11px;
-  font-weight: 400;
-  line-height: 1.2;
-  text-transform: none;
-}
+.orders-tabs .MuiTab-root { /* Styles matching .orders-tabs .MuiTab-root. */
+  min-width: 0; /* Sets min width to 0. */
+  min-height: 36px; /* Sets min height to 36px. */
+  padding: 0 12px 8px; /* Sets space inside the element to 0 12px 8px. */
+  color: #d7b686; /* Sets the text color to #d7b686. */
+  font-family: "Poppins", sans-serif; /* Sets font family to "Poppins", sans-serif. */
+  font-size: 11px; /* Sets font size to 11px. */
+  font-weight: 400; /* Sets font weight to 400. */
+  line-height: 1.2; /* Sets line height to 1.2. */
+  text-transform: none; /* Sets text transform to none. */
+} /* Ends the current style rule. */
 
-.orders-tabs .MuiTab-root.Mui-selected {
-  color: #343434;
-}
+.orders-tabs .MuiTab-root.Mui-selected { /* Styles matching .orders-tabs .MuiTab-root.Mui-selected. */
+  color: #343434; /* Sets the text color to #343434. */
+} /* Ends the current style rule. */
 
-.orders-content {
-  padding-top: 16px;
-}
+.orders-content { /* Styles matching .orders-content. */
+  padding-top: 16px; /* Sets padding top to 16px. */
+} /* Ends the current style rule. */
 
-.orders-list {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
+.orders-list { /* Styles matching .orders-list. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  gap: 14px; /* Sets space between children to 14px. */
+} /* Ends the current style rule. */
 
 .order-card,
 .orders-profile-card,
-.orders-payment-card {
-  border: 1px solid #dcdeee;
-  border-radius: 12px;
-  background: #f8f8ff;
-  box-shadow: 0 5px 9px rgba(0, 0, 0, 0.22), inset 0 0 14px rgba(168, 168, 204, 0.65);
-}
+.orders-payment-card { /* Styles matching .orders-payment-card. */
+  border: 1px solid #dcdeee; /* Sets the outline to 1px solid #dcdeee. */
+  border-radius: 12px; /* Sets border radius to 12px. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  box-shadow: 0 5px 9px rgba(0, 0, 0, 0.22), inset 0 0 14px rgba(168, 168, 204, 0.65); /* Sets box shadow to 0 5px 9px rgba(0, 0, 0, 0.22), inset 0 0 14px. */
+} /* Ends the current style rule. */
 
-.order-card {
-  min-height: 158px;
-  padding: 12px 14px 10px;
-}
+.order-card { /* Styles matching .order-card. */
+  min-height: 158px; /* Sets min height to 158px. */
+  padding: 12px 14px 10px; /* Sets space inside the element to 12px 14px 10px. */
+} /* Ends the current style rule. */
 
-.order-product-list {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
+.order-product-list { /* Styles matching .order-product-list. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  gap: 5px; /* Sets space between children to 5px. */
+} /* Ends the current style rule. */
 
-.order-product-row {
-  display: grid;
-  grid-template-columns: 34px minmax(0, 1fr) auto;
-  align-items: center;
-  min-height: 28px;
-  column-gap: 9px;
-  color: #151515;
-  font-family: "Poppins", sans-serif;
-  font-size: 13px;
-}
+.order-product-row { /* Styles matching .order-product-row. */
+  display: grid; /* Chooses the layout mode to grid. */
+  grid-template-columns: 34px minmax(0, 1fr) auto; /* Sets grid template columns to 34px minmax(0, 1fr) auto. */
+  align-items: center; /* Sets align items to center. */
+  min-height: 28px; /* Sets min height to 28px. */
+  column-gap: 9px; /* Sets column gap to 9px. */
+  color: #151515; /* Sets the text color to #151515. */
+  font-family: "Poppins", sans-serif; /* Sets font family to "Poppins", sans-serif. */
+  font-size: 13px; /* Sets font size to 13px. */
+} /* Ends the current style rule. */
 
-.order-product-image {
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  object-fit: cover;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
-}
+.order-product-image { /* Styles matching .order-product-image. */
+  width: 30px; /* Sets the width to 30px. */
+  height: 30px; /* Sets the height to 30px. */
+  border-radius: 50%; /* Sets border radius to 50%. */
+  object-fit: cover; /* Sets object fit to cover. */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25); /* Sets box shadow to 0 2px 4px rgba(0, 0, 0, 0.25). */
+} /* Ends the current style rule. */
 
-.order-product-name {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
+.order-product-name { /* Styles matching .order-product-name. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  text-overflow: ellipsis; /* Sets text overflow to ellipsis. */
+  white-space: nowrap; /* Sets white space to nowrap. */
+} /* Ends the current style rule. */
 
-.order-product-calculation {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: #4f5360;
-  font-size: 11px;
-  white-space: nowrap;
-}
+.order-product-calculation { /* Styles matching .order-product-calculation. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  gap: 8px; /* Sets space between children to 8px. */
+  color: #4f5360; /* Sets the text color to #4f5360. */
+  font-size: 11px; /* Sets font size to 11px. */
+  white-space: nowrap; /* Sets white space to nowrap. */
+} /* Ends the current style rule. */
 
-.order-product-calculation span {
-  color: #687184;
-  font-size: 15px;
-}
+.order-product-calculation span { /* Styles matching .order-product-calculation span. */
+  color: #687184; /* Sets the text color to #687184. */
+  font-size: 15px; /* Sets font size to 15px. */
+} /* Ends the current style rule. */
 
-.order-card-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-top: 10px;
-  padding-left: 5px;
-}
+.order-card-footer { /* Styles matching .order-card-footer. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  gap: 8px; /* Sets space between children to 8px. */
+  margin-top: 10px; /* Sets margin top to 10px. */
+  padding-left: 5px; /* Sets padding left to 5px. */
+} /* Ends the current style rule. */
 
-.order-totals {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  color: #303039;
-  font-size: 9px;
-  white-space: nowrap;
-}
+.order-totals { /* Styles matching .order-totals. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  gap: 7px; /* Sets space between children to 7px. */
+  color: #303039; /* Sets the text color to #303039. */
+  font-size: 9px; /* Sets font size to 9px. */
+  white-space: nowrap; /* Sets white space to nowrap. */
+} /* Ends the current style rule. */
 
-.order-totals strong {
-  font-size: 9px;
-  font-weight: 600;
-}
+.order-totals strong { /* Styles matching .order-totals strong. */
+  font-size: 9px; /* Sets font size to 9px. */
+  font-weight: 600; /* Sets font weight to 600. */
+} /* Ends the current style rule. */
 
-.order-totals .total-symbol {
-  color: #687184;
-  font-size: 15px;
-  font-weight: 600;
-}
+.order-totals .total-symbol { /* Styles matching .order-totals .total-symbol. */
+  color: #687184; /* Sets the text color to #687184. */
+  font-size: 15px; /* Sets font size to 15px. */
+  font-weight: 600; /* Sets font weight to 600. */
+} /* Ends the current style rule. */
 
-.order-actions {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
+.order-actions { /* Styles matching .order-actions. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  gap: 8px; /* Sets space between children to 8px. */
+} /* Ends the current style rule. */
 
-.order-actions .MuiButton-root {
-  min-width: 0;
-  padding: 4px 10px;
-  border-radius: 7px;
-  color: white;
-  font-family: "Poppins", sans-serif;
-  font-size: 9px;
-  line-height: 1.4;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
+.order-actions .MuiButton-root { /* Styles matching .order-actions .MuiButton-root. */
+  min-width: 0; /* Sets min width to 0. */
+  padding: 4px 10px; /* Sets space inside the element to 4px 10px. */
+  border-radius: 7px; /* Sets border radius to 7px. */
+  color: white; /* Sets the text color to white. */
+  font-family: "Poppins", sans-serif; /* Sets font family to "Poppins", sans-serif. */
+  font-size: 9px; /* Sets font size to 9px. */
+  line-height: 1.4; /* Sets line height to 1.4. */
+  text-transform: uppercase; /* Sets text transform to uppercase. */
+  white-space: nowrap; /* Sets white space to nowrap. */
+} /* Ends the current style rule. */
 
-.order-actions .order-cancel-button {
-  background: #d7b686;
-}
+.order-actions .order-cancel-button { /* Styles matching .order-actions .order-cancel-button. */
+  background: #d7b686; /* Sets the background to #d7b686. */
+} /* Ends the current style rule. */
 
-.order-actions .order-payment-button {
-  background: #69b65d;
-}
+.order-actions .order-payment-button { /* Styles matching .order-actions .order-payment-button. */
+  background: #69b65d; /* Sets the background to #69b65d. */
+} /* Ends the current style rule. */
 
-.order-actions .order-verify-button {
-  background: #398bd0;
-}
+.order-actions .order-verify-button { /* Styles matching .order-actions .order-verify-button. */
+  background: #398bd0; /* Sets the background to #398bd0. */
+} /* Ends the current style rule. */
 
-.order-time {
-  color: #353535;
-  font-size: 9px;
-  white-space: nowrap;
-}
+.order-time { /* Styles matching .order-time. */
+  color: #353535; /* Sets the text color to #353535. */
+  font-size: 9px; /* Sets font size to 9px. */
+  white-space: nowrap; /* Sets white space to nowrap. */
+} /* Ends the current style rule. */
 
-.order-empty-state {
-  display: grid;
-  min-height: 330px;
-  place-items: center;
-}
+.order-empty-state { /* Styles matching .order-empty-state. */
+  display: grid; /* Chooses the layout mode to grid. */
+  min-height: 330px; /* Sets min height to 330px. */
+  place-items: center; /* Sets place items to center. */
+} /* Ends the current style rule. */
 
-.order-empty-state img {
-  display: block;
-  width: min(220px, 75%);
-  height: auto;
-}
+.order-empty-state img { /* Styles matching .order-empty-state img. */
+  display: block; /* Chooses the layout mode to block. */
+  width: min(220px, 75%); /* Sets the width to min(220px, 75%). */
+  height: auto; /* Sets the height to auto. */
+} /* Ends the current style rule. */
 
-.orders-sidebar {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  padding-top: 52px;
-}
+.orders-sidebar { /* Styles matching .orders-sidebar. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  gap: 14px; /* Sets space between children to 14px. */
+  padding-top: 52px; /* Sets padding top to 52px. */
+} /* Ends the current style rule. */
 
-.orders-profile-card {
-  overflow: hidden;
-  min-height: 198px;
-  padding: 14px 12px 0;
-}
+.orders-profile-card { /* Styles matching .orders-profile-card. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  min-height: 198px; /* Sets min height to 198px. */
+  padding: 14px 12px 0; /* Sets space inside the element to 14px 12px 0. */
+} /* Ends the current style rule. */
 
-.orders-profile-summary {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  min-height: 148px;
-}
+.orders-profile-summary { /* Styles matching .orders-profile-summary. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center; /* Sets align items to center. */
+  min-height: 148px; /* Sets min height to 148px. */
+} /* Ends the current style rule. */
 
-.orders-avatar {
-  width: 76px;
-  height: 76px;
-  margin-bottom: 4px;
-  border-radius: 22px;
-  object-fit: cover;
-}
+.orders-avatar { /* Styles matching .orders-avatar. */
+  width: 76px; /* Sets the width to 76px. */
+  height: 76px; /* Sets the height to 76px. */
+  margin-bottom: 4px; /* Sets margin bottom to 4px. */
+  border-radius: 22px; /* Sets border radius to 22px. */
+  object-fit: cover; /* Sets object fit to cover. */
+} /* Ends the current style rule. */
 
-.orders-profile-summary strong {
-  color: #141414;
-  font-family: "Roboto Serif", Georgia, serif;
-  font-size: 20px;
-  font-weight: 500;
-}
+.orders-profile-summary strong { /* Styles matching .orders-profile-summary strong. */
+  color: #141414; /* Sets the text color to #141414. */
+  font-family: "Roboto Serif", Georgia, serif; /* Sets font family to "Roboto Serif", Georgia, serif. */
+  font-size: 20px; /* Sets font size to 20px. */
+  font-weight: 500; /* Sets font weight to 500. */
+} /* Ends the current style rule. */
 
-.orders-profile-summary > span {
-  margin-top: 1px;
-  color: #999;
-  font-size: 13px;
-  text-transform: uppercase;
-}
+.orders-profile-summary > span { /* Styles matching .orders-profile-summary > span. */
+  margin-top: 1px; /* Sets margin top to 1px. */
+  color: #999; /* Sets the text color to #999. */
+  font-size: 13px; /* Sets font size to 13px. */
+  text-transform: uppercase; /* Sets text transform to uppercase. */
+} /* Ends the current style rule. */
 
-.orders-address {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 36px;
-  border-top: 1px solid #aaa;
-  color: #343434;
-  font-size: 11px;
-}
+.orders-address { /* Styles matching .orders-address. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  gap: 6px; /* Sets space between children to 6px. */
+  min-height: 36px; /* Sets min height to 36px. */
+  border-top: 1px solid #aaa; /* Sets border top to 1px solid #aaa. */
+  color: #343434; /* Sets the text color to #343434. */
+  font-size: 11px; /* Sets font size to 11px. */
+} /* Ends the current style rule. */
 
-.orders-address .MuiSvgIcon-root {
-  color: #263759;
-  font-size: 17px;
-}
+.orders-address .MuiSvgIcon-root { /* Styles matching .orders-address .MuiSvgIcon-root. */
+  color: #263759; /* Sets the text color to #263759. */
+  font-size: 17px; /* Sets font size to 17px. */
+} /* Ends the current style rule. */
 
-.orders-payment-card {
-  padding: 14px 10px 12px;
-}
+.orders-payment-card { /* Styles matching .orders-payment-card. */
+  padding: 14px 10px 12px; /* Sets space inside the element to 14px 10px 12px. */
+} /* Ends the current style rule. */
 
-.payment-fields {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px;
-}
+.payment-fields { /* Styles matching .payment-fields. */
+  display: grid; /* Chooses the layout mode to grid. */
+  grid-template-columns: 1fr 1fr; /* Sets grid template columns to 1fr 1fr. */
+  gap: 6px; /* Sets space between children to 6px. */
+} /* Ends the current style rule. */
 
-.payment-field {
-  overflow: hidden;
-  min-height: 26px;
-  padding: 5px 6px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  color: #6d6d6d;
-  font-size: 9px;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
+.payment-field { /* Styles matching .payment-field. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  min-height: 26px; /* Sets min height to 26px. */
+  padding: 5px 6px; /* Sets space inside the element to 5px 6px. */
+  border: 1px solid #ccc; /* Sets the outline to 1px solid #ccc. */
+  border-radius: 5px; /* Sets border radius to 5px. */
+  color: #6d6d6d; /* Sets the text color to #6d6d6d. */
+  font-size: 9px; /* Sets font size to 9px. */
+  text-overflow: ellipsis; /* Sets text overflow to ellipsis. */
+  white-space: nowrap; /* Sets white space to nowrap. */
+} /* Ends the current style rule. */
 
-.payment-field-wide {
-  grid-column: 1 / -1;
-}
+.payment-field-wide { /* Styles matching .payment-field-wide. */
+  grid-column: 1 / -1; /* Sets grid column to 1 / -1. */
+} /* Ends the current style rule. */
 
-.payment-logos {
-  display: flex;
-  align-items: center;
-  justify-content: space-around;
-  gap: 8px;
-  margin-top: 22px;
-}
+.payment-logos { /* Styles matching .payment-logos. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: space-around; /* Sets justify content to space-around. */
+  gap: 8px; /* Sets space between children to 8px. */
+  margin-top: 22px; /* Sets margin top to 22px. */
+} /* Ends the current style rule. */
 
-.payment-logos img {
-  display: block;
-  width: 26px;
-  height: 18px;
-  object-fit: contain;
-}
+.payment-logos img { /* Styles matching .payment-logos img. */
+  display: block; /* Chooses the layout mode to block. */
+  width: 26px; /* Sets the width to 26px. */
+  height: 18px; /* Sets the height to 18px. */
+  object-fit: contain; /* Sets object fit to contain. */
+} /* Ends the current style rule. */
 
-@media (max-width: 760px) {
-  .orders-page {
-    min-height: 0;
-    padding: 24px 16px 48px;
-  }
+@media (max-width: 760px) { /* Applies the styles below under this rule. */
+  .orders-page { /* Styles matching .orders-page. */
+    min-height: 0; /* Sets min height to 0. */
+    padding: 24px 16px 48px; /* Sets space inside the element to 24px 16px 48px. */
+  } /* Ends the current style rule. */
 
-  .orders-page-container.MuiContainer-root {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
+  .orders-page-container.MuiContainer-root { /* Styles matching .orders-page-container.MuiContainer-root. */
+    grid-template-columns: 1fr; /* Sets grid template columns to 1fr. */
+    gap: 24px; /* Sets space between children to 24px. */
+  } /* Ends the current style rule. */
 
-  .orders-sidebar {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    padding-top: 0;
-  }
+  .orders-sidebar { /* Styles matching .orders-sidebar. */
+    display: grid; /* Chooses the layout mode to grid. */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Sets grid template columns to repeat(2, minmax(0, 1fr)). */
+    padding-top: 0; /* Sets padding top to 0. */
+  } /* Ends the current style rule. */
 
-  .order-card-footer {
-    align-items: flex-start;
-  }
-}
+  .order-card-footer { /* Styles matching .order-card-footer. */
+    align-items: flex-start; /* Sets align items to flex-start. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
-@media (max-width: 520px) {
-  .orders-tabs .MuiTab-root {
-    padding-right: 7px;
-    padding-left: 7px;
-    font-size: 10px;
-  }
+@media (max-width: 520px) { /* Applies the styles below under this rule. */
+  .orders-tabs .MuiTab-root { /* Styles matching .orders-tabs .MuiTab-root. */
+    padding-right: 7px; /* Sets padding right to 7px. */
+    padding-left: 7px; /* Sets padding left to 7px. */
+    font-size: 10px; /* Sets font size to 10px. */
+  } /* Ends the current style rule. */
 
-  .order-card {
-    padding: 10px;
-  }
+  .order-card { /* Styles matching .order-card. */
+    padding: 10px; /* Sets space inside the element to 10px. */
+  } /* Ends the current style rule. */
 
-  .order-card-footer {
-    align-items: flex-start;
-    flex-direction: column;
-  }
+  .order-card-footer { /* Styles matching .order-card-footer. */
+    align-items: flex-start; /* Sets align items to flex-start. */
+    flex-direction: column; /* Sets flex direction to column. */
+  } /* Ends the current style rule. */
 
-  .order-totals {
-    flex-wrap: wrap;
-  }
+  .order-totals { /* Styles matching .order-totals. */
+    flex-wrap: wrap; /* Sets flex wrap to wrap. */
+  } /* Ends the current style rule. */
 
-  .orders-sidebar {
-    grid-template-columns: 1fr;
-  }
-}
+  .orders-sidebar { /* Styles matching .orders-sidebar. */
+    grid-template-columns: 1fr; /* Sets grid template columns to 1fr. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */

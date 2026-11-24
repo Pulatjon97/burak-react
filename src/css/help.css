@@ -1,206 +1,206 @@
-.help-page {
-  width: 100%;
-  height: auto;
-  display: flex;
-  background: #f8f8ff;
-}
+.help-page { /* Styles matching .help-page. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.help-page .help-container {
-  margin-top: 50px;
-  margin-bottom: 50px;
-  flex-direction: row;
-}
+.help-page .help-container { /* Styles matching .help-page .help-container. */
+  margin-top: 50px; /* Sets margin top to 50px. */
+  margin-bottom: 50px; /* Sets margin bottom to 50px. */
+  flex-direction: row; /* Sets flex direction to row. */
+} /* Ends the current style rule. */
 
-.help-page .help-menu {
-  width: 100%;
-  height: 60px;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  border-bottom: 1px solid #f8f8ff;
-}
+.help-page .help-menu { /* Styles matching .help-page .help-menu. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 60px; /* Sets the height to 60px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: center; /* Sets justify content to center. */
+  border-bottom: 1px solid #f8f8ff; /* Sets border bottom to 1px solid #f8f8ff. */
+} /* Ends the current style rule. */
 
-.help-page .help-menu .table_list {
-  display: flex;
-  justify-content: space-between;
-  width: 75%;
-}
+.help-page .help-menu .table_list { /* Styles matching .help-page .help-menu .table_list. */
+  display: flex; /* Chooses the layout mode to flex. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  width: 75%; /* Sets the width to 75%. */
+} /* Ends the current style rule. */
 
-.help-page .help-menu .MuiTabs-flexContainer {
-  justify-content: space-between;
-}
+.help-page .help-menu .MuiTabs-flexContainer { /* Styles matching .help-page .help-menu .MuiTabs-flexContainer. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+} /* Ends the current style rule. */
 
-.help-page .help-panel {
-  padding: 24px;
-}
+.help-page .help-panel { /* Styles matching .help-page .help-panel. */
+  padding: 24px; /* Sets space inside the element to 24px. */
+} /* Ends the current style rule. */
 
-.help-page .help-panel[hidden] {
-  display: none;
-}
+.help-page .help-panel[hidden] { /* Styles matching .help-page .help-panel[hidden]. */
+  display: none; /* Chooses the layout mode to none. */
+} /* Ends the current style rule. */
 
-.help-page .help-main-content {
-  width: 100%;
-  height: 1000px;
-}
+.help-page .help-main-content { /* Styles matching .help-page .help-main-content. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 1000px; /* Sets the height to 1000px. */
+} /* Ends the current style rule. */
 
-.help-page .rules-box {
-  padding: 24px;
-  width: 100%;
-  height: auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  background: #f8f8ff;
-  border: 1px solid #ededed;
-  box-shadow: 0px 20px 30px rgba(25, 25, 46, 0.04);
-  border-radius: 8px;
-}
+.help-page .rules-box { /* Styles matching .help-page .rules-box. */
+  padding: 24px; /* Sets space inside the element to 24px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  border: 1px solid #ededed; /* Sets the outline to 1px solid #ededed. */
+  box-shadow: 0px 20px 30px rgba(25, 25, 46, 0.04); /* Sets box shadow to 0px 20px 30px rgba(25, 25, 46, 0.04). */
+  border-radius: 8px; /* Sets border radius to 8px. */
+} /* Ends the current style rule. */
 
-.rules-box .rules-frame {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-}
+.rules-box .rules-frame { /* Styles matching .rules-box .rules-frame. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.rules-box .rules-frame p {
-  border-bottom: 1px solid #dddddd;
-  color: #000000;
-  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
-  font-weight: 400;
-  font-size: 1rem;
-  letter-spacing: 0.00938em;
-}
+.rules-box .rules-frame p { /* Styles matching .rules-box .rules-frame p. */
+  border-bottom: 1px solid #dddddd; /* Sets border bottom to 1px solid #dddddd. */
+  color: #000000; /* Sets the text color to #000000. */
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif; /* Sets font family to "Roboto", "Helvetica", "Arial", sans-serif. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 1rem; /* Sets font size to 1rem. */
+  letter-spacing: 0.00938em; /* Sets letter spacing to 0.00938em. */
+} /* Ends the current style rule. */
 
-.help-page .accordion-menu {
-  width: 100%;
-  height: auto;
-  display: flex;
-  flex-direction: column;
-}
+.help-page .accordion-menu { /* Styles matching .help-page .accordion-menu. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.help-page .admin-letter-box {
-  padding: 60px;
-  width: 100%;
-  height: auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  background: #f8f8ff;
-  border: 1px solid #ededed;
-  box-shadow: 0px 20px 30px rgba(25, 25, 46, 0.04);
-  border-radius: 8px;
-}
+.help-page .admin-letter-box { /* Styles matching .help-page .admin-letter-box. */
+  padding: 60px; /* Sets space inside the element to 60px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  border: 1px solid #ededed; /* Sets the outline to 1px solid #ededed. */
+  box-shadow: 0px 20px 30px rgba(25, 25, 46, 0.04); /* Sets box shadow to 0px 20px 30px rgba(25, 25, 46, 0.04). */
+  border-radius: 8px; /* Sets border radius to 8px. */
+} /* Ends the current style rule. */
 
-.help-page .admin-letter-box .admin-letter-container {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-}
+.help-page .admin-letter-box .admin-letter-container { /* Styles matching .help-page .admin-letter-box .admin-letter-co. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.help-page .admin-letter-container .admin-letter-frame {
-  margin-top: 30px;
-  display: flex;
-  flex-direction: column;
-}
+.help-page .admin-letter-container .admin-letter-frame { /* Styles matching .help-page .admin-letter-container .admin-let. */
+  margin-top: 30px; /* Sets margin top to 30px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.help-page .admin-letter-frame span {
-  font-family: "ABeeZee";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 24px;
-  line-height: 28px;
-  color: #140342;
-}
+.help-page .admin-letter-frame span { /* Styles matching .help-page .admin-letter-frame span. */
+  font-family: "ABeeZee"; /* Sets font family to "ABeeZee". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 24px; /* Sets font size to 24px. */
+  line-height: 28px; /* Sets line height to 28px. */
+  color: #140342; /* Sets the text color to #140342. */
+} /* Ends the current style rule. */
 
-.help-page .admin-letter-frame p {
-  margin-top: 20px;
-  font-family: "Sedan";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 15px;
-  line-height: 26px;
-  color: #4f547b;
-}
+.help-page .admin-letter-frame p { /* Styles matching .help-page .admin-letter-frame p. */
+  margin-top: 20px; /* Sets margin top to 20px. */
+  font-family: "Sedan"; /* Sets font family to "Sedan". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 15px; /* Sets font size to 15px. */
+  line-height: 26px; /* Sets line height to 26px. */
+  color: #4f547b; /* Sets the text color to #4f547b. */
+} /* Ends the current style rule. */
 
-.help-page .admin-letter-container .admin-letter-frame {
-  display: flex;
-  flex-direction: column;
-}
+.help-page .admin-letter-container .admin-letter-frame { /* Styles matching .help-page .admin-letter-container .admin-let. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.help-page .admin-letter-frame .admin-input-box {
-  margin-top: 30px;
-  width: 100%;
-  height: auto;
-  display: flex;
-  flex-direction: column;
-}
+.help-page .admin-letter-frame .admin-input-box { /* Styles matching .help-page .admin-letter-frame .admin-input-b. */
+  margin-top: 30px; /* Sets margin top to 30px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.help-page .admin-letter-frame .admin-input-box label {
-  font-family: "Verdana";
-  font-style: normal;
-  font-weight: 700;
-  font-size: 16px;
-  line-height: 19px;
-  color: #140342;
-}
+.help-page .admin-letter-frame .admin-input-box label { /* Styles matching .help-page .admin-letter-frame .admin-input-b. */
+  font-family: "Verdana"; /* Sets font family to "Verdana". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 700; /* Sets font weight to 700. */
+  font-size: 16px; /* Sets font size to 16px. */
+  line-height: 19px; /* Sets line height to 19px. */
+  color: #140342; /* Sets the text color to #140342. */
+} /* Ends the current style rule. */
 
-.help-page .admin-letter-frame .admin-input-box input {
-  margin-top: 10px;
-  padding: 20px;
-  width: 100%;
-  height: 60px;
-  display: flex;
-  background: #f8f8ff;
-  border: 1px solid #dddddd;
-  border-radius: 8px;
-  font-family: "Verdana";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 15px;
-  line-height: 26px;
-  color: #4f547b;
-  box-sizing: border-box;
-}
+.help-page .admin-letter-frame .admin-input-box input { /* Styles matching .help-page .admin-letter-frame .admin-input-b. */
+  margin-top: 10px; /* Sets margin top to 10px. */
+  padding: 20px; /* Sets space inside the element to 20px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 60px; /* Sets the height to 60px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  border: 1px solid #dddddd; /* Sets the outline to 1px solid #dddddd. */
+  border-radius: 8px; /* Sets border radius to 8px. */
+  font-family: "Verdana"; /* Sets font family to "Verdana". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 15px; /* Sets font size to 15px. */
+  line-height: 26px; /* Sets line height to 26px. */
+  color: #4f547b; /* Sets the text color to #4f547b. */
+  box-sizing: border-box; /* Sets box sizing to border-box. */
+} /* Ends the current style rule. */
 
-.help-page .admin-letter-frame .admin-input-box textarea {
-  margin-top: 10px;
-  padding: 20px;
-  width: 100%;
-  height: 150px;
-  display: flex;
-  background: #f8f8ff;
-  border: 1px solid #dddddd;
-  border-radius: 8px;
-  font-family: "Verdana";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 15px;
-  line-height: 26px;
-  color: #4f547b;
-  box-sizing: border-box;
-}
+.help-page .admin-letter-frame .admin-input-box textarea { /* Styles matching .help-page .admin-letter-frame .admin-input-b. */
+  margin-top: 10px; /* Sets margin top to 10px. */
+  padding: 20px; /* Sets space inside the element to 20px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 150px; /* Sets the height to 150px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  border: 1px solid #dddddd; /* Sets the outline to 1px solid #dddddd. */
+  border-radius: 8px; /* Sets border radius to 8px. */
+  font-family: "Verdana"; /* Sets font family to "Verdana". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 15px; /* Sets font size to 15px. */
+  line-height: 26px; /* Sets line height to 26px. */
+  color: #4f547b; /* Sets the text color to #4f547b. */
+  box-sizing: border-box; /* Sets box sizing to border-box. */
+} /* Ends the current style rule. */
 
-@media (max-width: 600px) {
-  .help-page .help-container {
-    margin-top: 24px;
-    margin-bottom: 24px;
-    padding-left: 12px;
-    padding-right: 12px;
-  }
+@media (max-width: 600px) { /* Applies the styles below under this rule. */
+  .help-page .help-container { /* Styles matching .help-page .help-container. */
+    margin-top: 24px; /* Sets margin top to 24px. */
+    margin-bottom: 24px; /* Sets margin bottom to 24px. */
+    padding-left: 12px; /* Sets padding left to 12px. */
+    padding-right: 12px; /* Sets padding right to 12px. */
+  } /* Ends the current style rule. */
 
-  .help-page .help-menu .table_list {
-    width: 100%;
-  }
+  .help-page .help-menu .table_list { /* Styles matching .help-page .help-menu .table_list. */
+    width: 100%; /* Sets the width to 100%. */
+  } /* Ends the current style rule. */
 
-  .help-page .help-panel {
-    padding: 12px 0;
-  }
+  .help-page .help-panel { /* Styles matching .help-page .help-panel. */
+    padding: 12px 0; /* Sets space inside the element to 12px 0. */
+  } /* Ends the current style rule. */
 
-  .help-page .admin-letter-box {
-    padding: 24px 16px;
-  }
-}
+  .help-page .admin-letter-box { /* Styles matching .help-page .admin-letter-box. */
+    padding: 24px 16px; /* Sets space inside the element to 24px 16px. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */

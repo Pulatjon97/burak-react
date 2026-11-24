@@ -1,797 +1,797 @@
-.products-page {
-  width: 100%;
-  color: #292929;
-  background: #f8f8ff;
-}
+.products-page { /* Styles matching .products-page. */
+  width: 100%; /* Sets the width to 100%. */
+  color: #292929; /* Sets the text color to #292929. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.products-catalog {
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 1252px;
-  min-height: 0;
-  margin: 0 auto;
-  padding: 24px 34px 30px;
-}
+.products-catalog { /* Styles matching .products-catalog. */
+  box-sizing: border-box; /* Sets box sizing to border-box. */
+  width: 100%; /* Sets the width to 100%. */
+  max-width: 1252px; /* Sets max width to 1252px. */
+  min-height: 0; /* Sets min height to 0. */
+  margin: 0 auto; /* Sets space outside the element to 0 auto. */
+  padding: 24px 34px 30px; /* Sets space inside the element to 24px 34px 30px. */
+} /* Ends the current style rule. */
 
-.products-topline {
-  position: relative;
-  display: flex;
-  min-height: 154px;
-  align-items: flex-start;
-  justify-content: center;
-}
+.products-topline { /* Styles matching .products-topline. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  display: flex; /* Chooses the layout mode to flex. */
+  min-height: 154px; /* Sets min height to 154px. */
+  align-items: flex-start; /* Sets align items to flex-start. */
+  justify-content: center; /* Sets justify content to center. */
+} /* Ends the current style rule. */
 
-.products-topline h1 {
-  margin: 20px 0 0;
-  color: #343434;
-  font-family: "Roboto Serif", Georgia, serif;
-  font-size: 36px;
-  font-weight: 600;
-  line-height: 1.3;
-  text-align: center;
-}
+.products-topline h1 { /* Styles matching .products-topline h1. */
+  margin: 20px 0 0; /* Sets space outside the element to 20px 0 0. */
+  color: #343434; /* Sets the text color to #343434. */
+  font-family: "Roboto Serif", Georgia, serif; /* Sets font family to "Roboto Serif", Georgia, serif. */
+  font-size: 36px; /* Sets font size to 36px. */
+  font-weight: 600; /* Sets font weight to 600. */
+  line-height: 1.3; /* Sets line height to 1.3. */
+  text-align: center; /* Sets text align to center. */
+} /* Ends the current style rule. */
 
-.product-search {
-  position: absolute;
-  top: 24px;
-  right: 0;
-  display: flex;
-  width: 230px;
-  height: 36px;
-  overflow: hidden;
-  border: 1px solid #e2e2e8;
-  border-radius: 20px;
-  background: #fff;
-  box-shadow: 0 2px 6px rgba(18, 24, 32, 0.06);
-}
+.product-search { /* Styles matching .product-search. */
+  position: absolute; /* Chooses how the element is positioned to absolute. */
+  top: 24px; /* Sets top to 24px. */
+  right: 0; /* Sets right to 0. */
+  display: flex; /* Chooses the layout mode to flex. */
+  width: 230px; /* Sets the width to 230px. */
+  height: 36px; /* Sets the height to 36px. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  border: 1px solid #e2e2e8; /* Sets the outline to 1px solid #e2e2e8. */
+  border-radius: 20px; /* Sets border radius to 20px. */
+  background: #fff; /* Sets the background to #fff. */
+  box-shadow: 0 2px 6px rgba(18, 24, 32, 0.06); /* Sets box shadow to 0 2px 6px rgba(18, 24, 32, 0.06). */
+} /* Ends the current style rule. */
 
-.product-search input {
-  min-width: 0;
-  flex: 1;
-  padding: 0 12px;
-  border: 0;
-  outline: 0;
-  background: transparent;
-  color: #343434;
-  font: inherit;
-  font-size: 12px;
-}
+.product-search input { /* Styles matching .product-search input. */
+  min-width: 0; /* Sets min width to 0. */
+  flex: 1; /* Sets flex to 1. */
+  padding: 0 12px; /* Sets space inside the element to 0 12px. */
+  border: 0; /* Sets the outline to 0. */
+  outline: 0; /* Sets outline to 0. */
+  background: transparent; /* Sets the background to transparent. */
+  color: #343434; /* Sets the text color to #343434. */
+  font: inherit; /* Sets font to inherit. */
+  font-size: 12px; /* Sets font size to 12px. */
+} /* Ends the current style rule. */
 
-.product-search button {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  margin: 3px;
-  padding: 0 10px;
-  border: 0;
-  border-radius: 14px;
-  background: #343434;
-  color: #f8f8ff;
-  cursor: pointer;
-  font-size: 10px;
-  text-transform: uppercase;
-}
+.product-search button { /* Styles matching .product-search button. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  gap: 5px; /* Sets space between children to 5px. */
+  margin: 3px; /* Sets space outside the element to 3px. */
+  padding: 0 10px; /* Sets space inside the element to 0 10px. */
+  border: 0; /* Sets the outline to 0. */
+  border-radius: 14px; /* Sets border radius to 14px. */
+  background: #343434; /* Sets the background to #343434. */
+  color: #f8f8ff; /* Sets the text color to #f8f8ff. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+  font-size: 10px; /* Sets font size to 10px. */
+  text-transform: uppercase; /* Sets text transform to uppercase. */
+} /* Ends the current style rule. */
 
-.products-layout {
-  display: grid;
-  grid-template-columns: 38px minmax(0, 1fr);
-  gap: 14px;
-  align-items: start;
-}
+.products-layout { /* Styles matching .products-layout. */
+  display: grid; /* Chooses the layout mode to grid. */
+  grid-template-columns: 38px minmax(0, 1fr); /* Sets grid template columns to 38px minmax(0, 1fr). */
+  gap: 14px; /* Sets space between children to 14px. */
+  align-items: start; /* Sets align items to start. */
+} /* Ends the current style rule. */
 
-.category-rail {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding-top: 24px;
-}
+.category-rail { /* Styles matching .category-rail. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  gap: 10px; /* Sets space between children to 10px. */
+  padding-top: 24px; /* Sets padding top to 24px. */
+} /* Ends the current style rule. */
 
-.category-rail button {
-  box-sizing: border-box;
-  width: 38px;
-  min-width: 0;
-  min-height: 68px;
-  padding: 7px 3px;
-  border: 1px solid #d7b686;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1.1;
-  text-transform: uppercase;
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
-}
+.category-rail button { /* Styles matching .category-rail button. */
+  box-sizing: border-box; /* Sets box sizing to border-box. */
+  width: 38px; /* Sets the width to 38px. */
+  min-width: 0; /* Sets min width to 0. */
+  min-height: 68px; /* Sets min height to 68px. */
+  padding: 7px 3px; /* Sets space inside the element to 7px 3px. */
+  border: 1px solid #d7b686; /* Sets the outline to 1px solid #d7b686. */
+  border-radius: 6px; /* Sets border radius to 6px. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+  font-size: 12px; /* Sets font size to 12px. */
+  font-weight: 700; /* Sets font weight to 700. */
+  line-height: 1.1; /* Sets line height to 1.1. */
+  text-transform: uppercase; /* Sets text transform to uppercase. */
+  writing-mode: vertical-rl; /* Sets writing mode to vertical-rl. */
+  transform: rotate(180deg); /* Moves or scales the element to rotate(180deg). */
+} /* Ends the current style rule. */
 
 
-.products-content {
-  min-width: 0;
-}
+.products-content { /* Styles matching .products-content. */
+  min-width: 0; /* Sets min width to 0. */
+} /* Ends the current style rule. */
 
-.products-toolbar {
-  display: flex;
-  justify-content: flex-end;
-  gap: 12px;
-  min-height: 42px;
-  margin-bottom: 26px;
-}
+.products-toolbar { /* Styles matching .products-toolbar. */
+  display: flex; /* Chooses the layout mode to flex. */
+  justify-content: flex-end; /* Sets justify content to flex-end. */
+  gap: 12px; /* Sets space between children to 12px. */
+  min-height: 42px; /* Sets min height to 42px. */
+  margin-bottom: 26px; /* Sets margin bottom to 26px. */
+} /* Ends the current style rule. */
 
-.products-toolbar button {
-  min-width: 68px;
-  height: 40px;
-  padding: 0 14px;
-  border: 1px solid #d7b686;
-  border-radius: 5px;
-  background: #e8c999;
-  color: #343434;
-  cursor: pointer;
-  font-size: 13px;
-  font-weight: 700;
-  text-transform: uppercase;
-}
+.products-toolbar button { /* Styles matching .products-toolbar button. */
+  min-width: 68px; /* Sets min width to 68px. */
+  height: 40px; /* Sets the height to 40px. */
+  padding: 0 14px; /* Sets space inside the element to 0 14px. */
+  border: 1px solid #d7b686; /* Sets the outline to 1px solid #d7b686. */
+  border-radius: 5px; /* Sets border radius to 5px. */
+  background: #e8c999; /* Sets the background to #e8c999. */
+  color: #343434; /* Sets the text color to #343434. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+  font-size: 13px; /* Sets font size to 13px. */
+  font-weight: 700; /* Sets font weight to 700. */
+  text-transform: uppercase; /* Sets text transform to uppercase. */
+} /* Ends the current style rule. */
 
-.products-toolbar button.active {
-  border-color: #343434;
-  background: #343434;
-  color: #fff;
-}
+.products-toolbar button.active { /* Styles matching .products-toolbar button.active. */
+  border-color: #343434; /* Sets border color to #343434. */
+  background: #343434; /* Sets the background to #343434. */
+  color: #fff; /* Sets the text color to #fff. */
+} /* Ends the current style rule. */
 
-.product-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 26px 22px;
-}
+.product-grid { /* Styles matching .product-grid. */
+  display: grid; /* Chooses the layout mode to grid. */
+  grid-template-columns: repeat(4, minmax(0, 1fr)); /* Sets grid template columns to repeat(4, minmax(0, 1fr)). */
+  gap: 26px 22px; /* Sets space between children to 26px 22px. */
+} /* Ends the current style rule. */
 
-.product-card {
-  min-width: 0;
-  border-radius: 0;
-  color: inherit;
-  text-decoration: none;
-  cursor: pointer;
-}
+.product-card { /* Styles matching .product-card. */
+  min-width: 0; /* Sets min width to 0. */
+  border-radius: 0; /* Sets border radius to 0. */
+  color: inherit; /* Sets the text color to inherit. */
+  text-decoration: none; /* Sets text decoration to none. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+} /* Ends the current style rule. */
 
-.product-img {
-  position: relative;
-  overflow: hidden;
-  aspect-ratio: 1;
-  border-radius: 0 48px 0 0;
-  background: #e5e5e5;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: contain;
-}
+.product-img { /* Styles matching .product-img. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  aspect-ratio: 1; /* Sets aspect ratio to 1. */
+  border-radius: 0 48px 0 0; /* Sets border radius to 0 48px 0 0. */
+  background: #e5e5e5; /* Sets the background to #e5e5e5. */
+  background-position: center; /* Sets background position to center. */
+  background-repeat: no-repeat; /* Sets background repeat to no-repeat. */
+  background-size: contain; /* Sets background size to contain. */
+} /* Ends the current style rule. */
 
-.product-img img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 180ms ease;
-}
+.product-img img { /* Styles matching .product-img img. */
+  display: block; /* Chooses the layout mode to block. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  object-fit: cover; /* Sets object fit to cover. */
+  transition: transform 180ms ease; /* Animates style changes to transform 180ms ease. */
+} /* Ends the current style rule. */
 
-.product-card:hover .product-img img {
-  transform: scale(1.035);
-}
+.product-card:hover .product-img img { /* Styles matching .product-card:hover .product-img img. */
+  transform: scale(1.035); /* Moves or scales the element to scale(1.035). */
+} /* Ends the current style rule. */
 
-.product-hover-actions {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.35);
-  opacity: 0;
-  transition: opacity 160ms ease;
-}
+.product-hover-actions { /* Styles matching .product-hover-actions. */
+  position: absolute; /* Chooses how the element is positioned to absolute. */
+  inset: 0; /* Sets inset to 0. */
+  background: rgba(0, 0, 0, 0.35); /* Sets the background to rgba(0, 0, 0, 0.35). */
+  opacity: 0; /* Sets transparency to 0. */
+  transition: opacity 160ms ease; /* Animates style changes to opacity 160ms ease. */
+} /* Ends the current style rule. */
 
 .product-card:hover .product-hover-actions,
-.product-card:focus-within .product-hover-actions {
-  opacity: 1;
-}
+.product-card:focus-within .product-hover-actions { /* Styles matching .product-card:focus-within .product-hover-act. */
+  opacity: 1; /* Sets transparency to 1. */
+} /* Ends the current style rule. */
 
-.product-img .product-hover-actions .shop-btn {
-  position: absolute;
-  top: auto;
-  right: auto;
-  bottom: 14px;
-  left: 14px;
-  display: inline-flex;
-  width: 60px;
-  height: 54px;
-  align-items: center;
-  justify-content: center;
-  border: 2px solid rgba(255, 255, 255, 0.9);
-  border-radius: 14px;
-  background: #ad18bd;
-  color: #fff;
-  cursor: pointer;
-  margin: 0;
-  transform: none;
-  transition: transform 160ms ease, background-color 160ms ease;
-}
+.product-img .product-hover-actions .shop-btn { /* Styles matching .product-img .product-hover-actions .shop-btn. */
+  position: absolute; /* Chooses how the element is positioned to absolute. */
+  top: auto; /* Sets top to auto. */
+  right: auto; /* Sets right to auto. */
+  bottom: 14px; /* Sets bottom to 14px. */
+  left: 14px; /* Sets left to 14px. */
+  display: inline-flex; /* Chooses the layout mode to inline-flex. */
+  width: 60px; /* Sets the width to 60px. */
+  height: 54px; /* Sets the height to 54px. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  border: 2px solid rgba(255, 255, 255, 0.9); /* Sets the outline to 2px solid rgba(255, 255, 255, 0.9). */
+  border-radius: 14px; /* Sets border radius to 14px. */
+  background: #ad18bd; /* Sets the background to #ad18bd. */
+  color: #fff; /* Sets the text color to #fff. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+  margin: 0; /* Sets space outside the element to 0. */
+  transform: none; /* Moves or scales the element to none. */
+  transition: transform 160ms ease, background-color 160ms ease; /* Animates style changes to transform 160ms ease, background-color 160ms . */
+} /* Ends the current style rule. */
 
-.product-img .product-hover-actions .shop-btn:hover {
-  transform: translateY(-2px);
-  background: #9510a4;
-}
+.product-img .product-hover-actions .shop-btn:hover { /* Styles matching .product-img .product-hover-actions .shop-btn. */
+  transform: translateY(-2px); /* Moves or scales the element to translateY(-2px). */
+  background: #9510a4; /* Sets the background to #9510a4. */
+} /* Ends the current style rule. */
 
-.product-img .product-hover-actions .shop-btn img {
-  width: 30px;
-  height: 30px;
-}
+.product-img .product-hover-actions .shop-btn img { /* Styles matching .product-img .product-hover-actions .shop-btn. */
+  width: 30px; /* Sets the width to 30px. */
+  height: 30px; /* Sets the height to 30px. */
+} /* Ends the current style rule. */
 
-.product-img .product-hover-actions .shop-btn svg {
-  font-size: 29px;
-}
+.product-img .product-hover-actions .shop-btn svg { /* Styles matching .product-img .product-hover-actions .shop-btn. */
+  font-size: 29px; /* Sets font size to 29px. */
+} /* Ends the current style rule. */
 
-.product-img .product-hover-actions .view-btn {
-  position: absolute;
-  top: auto;
-  right: 14px;
-  bottom: 14px;
-  left: auto;
-  display: inline-flex;
-  width: 64px;
-  height: 56px;
-  min-width: 64px;
-  margin: 0;
-  padding: 0;
-  color: #e3e3e3;
-  font: 17px Arial, sans-serif;
-}
+.product-img .product-hover-actions .view-btn { /* Styles matching .product-img .product-hover-actions .view-btn. */
+  position: absolute; /* Chooses how the element is positioned to absolute. */
+  top: auto; /* Sets top to auto. */
+  right: 14px; /* Sets right to 14px. */
+  bottom: 14px; /* Sets bottom to 14px. */
+  left: auto; /* Sets left to auto. */
+  display: inline-flex; /* Chooses the layout mode to inline-flex. */
+  width: 64px; /* Sets the width to 64px. */
+  height: 56px; /* Sets the height to 56px. */
+  min-width: 64px; /* Sets min width to 64px. */
+  margin: 0; /* Sets space outside the element to 0. */
+  padding: 0; /* Sets space inside the element to 0. */
+  color: #e3e3e3; /* Sets the text color to #e3e3e3. */
+  font: 17px Arial, sans-serif; /* Sets font to 17px Arial, sans-serif. */
+} /* Ends the current style rule. */
 
-.view-btn .MuiBadge-root {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+.view-btn .MuiBadge-root { /* Styles matching .view-btn .MuiBadge-root. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+} /* Ends the current style rule. */
 
-.view-btn .MuiBadge-badge {
-  top: -8px;
-  right: -12px;
-  min-width: 20px;
-  height: 20px;
-  padding: 0 5px;
-  border-radius: 50%;
-  background: #e6c798;
-  color: #343434;
-}
+.view-btn .MuiBadge-badge { /* Styles matching .view-btn .MuiBadge-badge. */
+  top: -8px; /* Sets top to -8px. */
+  right: -12px; /* Sets right to -12px. */
+  min-width: 20px; /* Sets min width to 20px. */
+  height: 20px; /* Sets the height to 20px. */
+  padding: 0 5px; /* Sets space inside the element to 0 5px. */
+  border-radius: 50%; /* Sets border radius to 50%. */
+  background: #e6c798; /* Sets the background to #e6c798. */
+  color: #343434; /* Sets the text color to #343434. */
+} /* Ends the current style rule. */
 
-.view-btn .MuiSvgIcon-root {
-  width: 28px;
-  height: 28px;
-  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
-}
+.view-btn .MuiSvgIcon-root { /* Styles matching .view-btn .MuiSvgIcon-root. */
+  width: 28px; /* Sets the width to 28px. */
+  height: 28px; /* Sets the height to 28px. */
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35)); /* Sets filter to drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35)). */
+} /* Ends the current style rule. */
 
-.product-card .product-sale {
-  position: absolute;
-  z-index: 1;
-  top: 12px;
-  left: 12px;
-  padding: 7px 14px;
-  border-radius: 18px;
-  background: #f28a19;
-  color: #fff;
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: uppercase;
-}
+.product-card .product-sale { /* Styles matching .product-card .product-sale. */
+  position: absolute; /* Chooses how the element is positioned to absolute. */
+  z-index: 1; /* Sets z index to 1. */
+  top: 12px; /* Sets top to 12px. */
+  left: 12px; /* Sets left to 12px. */
+  padding: 7px 14px; /* Sets space inside the element to 7px 14px. */
+  border-radius: 18px; /* Sets border radius to 18px. */
+  background: #f28a19; /* Sets the background to #f28a19. */
+  color: #fff; /* Sets the text color to #fff. */
+  font-size: 12px; /* Sets font size to 12px. */
+  font-weight: 700; /* Sets font weight to 700. */
+  text-transform: uppercase; /* Sets text transform to uppercase. */
+} /* Ends the current style rule. */
 
-.product-card > .product-desc {
-  display: flex;
-  min-height: 96px;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 7px;
-  padding: 12px 6px 16px;
-  background: transparent;
-  font-family: "Roboto Serif", Georgia, serif;
-}
+.product-card > .product-desc { /* Styles matching .product-card > .product-desc. */
+  display: flex; /* Chooses the layout mode to flex. */
+  min-height: 96px; /* Sets min height to 96px. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  gap: 7px; /* Sets space between children to 7px. */
+  padding: 12px 6px 16px; /* Sets space inside the element to 12px 6px 16px. */
+  background: transparent; /* Sets the background to transparent. */
+  font-family: "Roboto Serif", Georgia, serif; /* Sets font family to "Roboto Serif", Georgia, serif. */
+} /* Ends the current style rule. */
 
-.product-card .product-title {
-  max-width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.2;
-}
+.product-card .product-title { /* Styles matching .product-card .product-title. */
+  max-width: 100%; /* Sets max width to 100%. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  text-overflow: ellipsis; /* Sets text overflow to ellipsis. */
+  white-space: nowrap; /* Sets white space to nowrap. */
+  font-size: 18px; /* Sets font size to 18px. */
+  font-weight: 600; /* Sets font weight to 600. */
+  line-height: 1.2; /* Sets line height to 1.2. */
+} /* Ends the current style rule. */
 
-.product-price {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  flex: 0 0 auto;
-  font-family: Arial, sans-serif;
-  font-size: 26px;
-  line-height: 1;
-  color: #d7b686;
-}
+.product-price { /* Styles matching .product-price. */
+  display: inline-flex; /* Chooses the layout mode to inline-flex. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  gap: 8px; /* Sets space between children to 8px. */
+  flex: 0 0 auto; /* Sets flex to 0 0 auto. */
+  font-family: Arial, sans-serif; /* Sets font family to Arial, sans-serif. */
+  font-size: 26px; /* Sets font size to 26px. */
+  line-height: 1; /* Sets line height to 1. */
+  color: #d7b686; /* Sets the text color to #d7b686. */
+} /* Ends the current style rule. */
 
-.price-coin {
-  display: inline-flex;
-  width: 27px;
-  height: 27px;
-  align-items: center;
-  justify-content: center;
-  border: 3px solid #fff;
-  border-radius: 50%;
-  background: #f5a900;
-  box-shadow: 0 0 0 1px #f5a900;
-  color: #fff;
-  font-size: 16px;
-  font-weight: 700;
-}
+.price-coin { /* Styles matching .price-coin. */
+  display: inline-flex; /* Chooses the layout mode to inline-flex. */
+  width: 27px; /* Sets the width to 27px. */
+  height: 27px; /* Sets the height to 27px. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  border: 3px solid #fff; /* Sets the outline to 3px solid #fff. */
+  border-radius: 50%; /* Sets border radius to 50%. */
+  background: #f5a900; /* Sets the background to #f5a900. */
+  box-shadow: 0 0 0 1px #f5a900; /* Sets box shadow to 0 0 0 1px #f5a900. */
+  color: #fff; /* Sets the text color to #fff. */
+  font-size: 16px; /* Sets font size to 16px. */
+  font-weight: 700; /* Sets font weight to 700. */
+} /* Ends the current style rule. */
 
-.products-pagination {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  margin: 22px 0 0;
-}
+.products-pagination { /* Styles matching .products-pagination. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  gap: 8px; /* Sets space between children to 8px. */
+  margin: 22px 0 0; /* Sets space outside the element to 22px 0 0. */
+} /* Ends the current style rule. */
 
-.products-pagination button {
-  display: inline-flex;
-  width: 30px;
-  height: 30px;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  color: #27344a;
-  cursor: pointer;
-  font: 14px Arial, sans-serif;
-}
+.products-pagination button { /* Styles matching .products-pagination button. */
+  display: inline-flex; /* Chooses the layout mode to inline-flex. */
+  width: 30px; /* Sets the width to 30px. */
+  height: 30px; /* Sets the height to 30px. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  padding: 0; /* Sets space inside the element to 0. */
+  border: 0; /* Sets the outline to 0. */
+  border-radius: 50%; /* Sets border radius to 50%. */
+  background: transparent; /* Sets the background to transparent. */
+  color: #27344a; /* Sets the text color to #27344a. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+  font: 14px Arial, sans-serif; /* Sets font to 14px Arial, sans-serif. */
+} /* Ends the current style rule. */
 
-.products-pagination button.active {
-  background: #e8c999;
-  color: #343434;
-}
+.products-pagination button.active { /* Styles matching .products-pagination button.active. */
+  background: #e8c999; /* Sets the background to #e8c999. */
+  color: #343434; /* Sets the text color to #343434. */
+} /* Ends the current style rule. */
 
-.products-pagination button:disabled {
-  color: #aeb5c3;
-  cursor: default;
-}
+.products-pagination button:disabled { /* Styles matching .products-pagination button:disabled. */
+  color: #aeb5c3; /* Sets the text color to #aeb5c3. */
+  cursor: default; /* Chooses the mouse pointer style to default. */
+} /* Ends the current style rule. */
 
-.products-pagination button:not(:disabled):hover:not(.active) {
-  background: rgba(215, 182, 134, 0.28);
-}
+.products-pagination button:not(:disabled):hover:not(.active) { /* Styles matching .products-pagination button:not(:disabled):ho. */
+  background: rgba(215, 182, 134, 0.28); /* Sets the background to rgba(215, 182, 134, 0.28). */
+} /* Ends the current style rule. */
 
-@media (max-width: 700px) {
-  .product-card > .product-desc {
-    min-height: 76px;
-    gap: 5px;
-  }
+@media (max-width: 700px) { /* Applies the styles below under this rule. */
+  .product-card > .product-desc { /* Styles matching .product-card > .product-desc. */
+    min-height: 76px; /* Sets min height to 76px. */
+    gap: 5px; /* Sets space between children to 5px. */
+  } /* Ends the current style rule. */
 
-  .product-card .product-title {
-    font-size: 15px;
-  }
+  .product-card .product-title { /* Styles matching .product-card .product-title. */
+    font-size: 15px; /* Sets font size to 15px. */
+  } /* Ends the current style rule. */
 
-  .product-price {
-    gap: 6px;
-    font-size: 21px;
-  }
+  .product-price { /* Styles matching .product-price. */
+    gap: 6px; /* Sets space between children to 6px. */
+    font-size: 21px; /* Sets font size to 21px. */
+  } /* Ends the current style rule. */
 
-  .price-coin {
-    width: 23px;
-    height: 23px;
-    font-size: 14px;
-  }
-}
+  .price-coin { /* Styles matching .price-coin. */
+    width: 23px; /* Sets the width to 23px. */
+    height: 23px; /* Sets the height to 23px. */
+    font-size: 14px; /* Sets font size to 14px. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
-.no-products {
-  grid-column: 1 / -1;
-  padding: 24px;
-  color: #626262;
-  text-align: center;
-}
+.no-products { /* Styles matching .no-products. */
+  grid-column: 1 / -1; /* Sets grid column to 1 / -1. */
+  padding: 24px; /* Sets space inside the element to 24px. */
+  color: #626262; /* Sets the text color to #626262. */
+  text-align: center; /* Sets text align to center. */
+} /* Ends the current style rule. */
 
-.family-brands {
-  box-sizing: border-box;
-  min-height: 390px;
-  padding: 48px 24px 42px;
-  background: #0d1517;
-  text-align: center;
-}
+.family-brands { /* Styles matching .family-brands. */
+  box-sizing: border-box; /* Sets box sizing to border-box. */
+  min-height: 390px; /* Sets min height to 390px. */
+  padding: 48px 24px 42px; /* Sets space inside the element to 48px 24px 42px. */
+  background: #0d1517; /* Sets the background to #0d1517. */
+  text-align: center; /* Sets text align to center. */
+} /* Ends the current style rule. */
 
 .family-brands h2,
-.restaurant-address h2 {
-  margin: 0 0 34px;
-  font-family: "Roboto Serif", Georgia, serif;
-  font-size: 22px;
-  font-weight: 600;
-}
+.restaurant-address h2 { /* Styles matching .restaurant-address h2. */
+  margin: 0 0 34px; /* Sets space outside the element to 0 0 34px. */
+  font-family: "Roboto Serif", Georgia, serif; /* Sets font family to "Roboto Serif", Georgia, serif. */
+  font-size: 22px; /* Sets font size to 22px. */
+  font-weight: 600; /* Sets font weight to 600. */
+} /* Ends the current style rule. */
 
-.family-brands h2 {
-  color: #d7b686;
-}
+.family-brands h2 { /* Styles matching .family-brands h2. */
+  color: #d7b686; /* Sets the text color to #d7b686. */
+} /* Ends the current style rule. */
 
-.family-brand-grid {
-  display: grid;
-  width: min(820px, 100%);
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 36px;
-  margin: 0 auto;
-}
+.family-brand-grid { /* Styles matching .family-brand-grid. */
+  display: grid; /* Chooses the layout mode to grid. */
+  width: min(820px, 100%); /* Sets the width to min(820px, 100%). */
+  grid-template-columns: repeat(4, minmax(0, 1fr)); /* Sets grid template columns to repeat(4, minmax(0, 1fr)). */
+  gap: 36px; /* Sets space between children to 36px. */
+  margin: 0 auto; /* Sets space outside the element to 0 auto. */
+} /* Ends the current style rule. */
 
-.family-brand {
-  display: flex;
-  height: 220px;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  border: 2px solid #60666a;
-  border-radius: 14px;
-  background: #101719;
-  box-shadow: 0 0 10px rgba(255, 255, 255, 0.35);
-}
+.family-brand { /* Styles matching .family-brand. */
+  display: flex; /* Chooses the layout mode to flex. */
+  height: 220px; /* Sets the height to 220px. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  border: 2px solid #60666a; /* Sets the outline to 2px solid #60666a. */
+  border-radius: 14px; /* Sets border radius to 14px. */
+  background: #101719; /* Sets the background to #101719. */
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.35); /* Sets box shadow to 0 0 10px rgba(255, 255, 255, 0.35). */
+} /* Ends the current style rule. */
 
-.family-brand img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
+.family-brand img { /* Styles matching .family-brand img. */
+  display: block; /* Chooses the layout mode to block. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  object-fit: contain; /* Sets object fit to contain. */
+} /* Ends the current style rule. */
 
-.restaurant-address {
-  box-sizing: border-box;
-  min-height: 510px;
-  padding: 48px 24px 38px;
-  background: #f8f8ff;
-  text-align: center;
-}
+.restaurant-address { /* Styles matching .restaurant-address. */
+  box-sizing: border-box; /* Sets box sizing to border-box. */
+  min-height: 510px; /* Sets min height to 510px. */
+  padding: 48px 24px 38px; /* Sets space inside the element to 48px 24px 38px. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  text-align: center; /* Sets text align to center. */
+} /* Ends the current style rule. */
 
-.restaurant-address h2 {
-  color: #343434;
-}
+.restaurant-address h2 { /* Styles matching .restaurant-address h2. */
+  color: #343434; /* Sets the text color to #343434. */
+} /* Ends the current style rule. */
 
-.restaurant-address iframe {
-  display: block;
-  width: min(820px, 100%);
-  height: 340px;
-  margin: 0 auto;
-  border: 0;
-}
+.restaurant-address iframe { /* Styles matching .restaurant-address iframe. */
+  display: block; /* Chooses the layout mode to block. */
+  width: min(820px, 100%); /* Sets the width to min(820px, 100%). */
+  height: 340px; /* Sets the height to 340px. */
+  margin: 0 auto; /* Sets space outside the element to 0 auto. */
+  border: 0; /* Sets the outline to 0. */
+} /* Ends the current style rule. */
 
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  clip-path: inset(50%);
-}
+.sr-only { /* Styles matching .sr-only. */
+  position: absolute; /* Chooses how the element is positioned to absolute. */
+  width: 1px; /* Sets the width to 1px. */
+  height: 1px; /* Sets the height to 1px. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  clip: rect(0, 0, 0, 0); /* Sets clip to rect(0, 0, 0, 0). */
+  white-space: nowrap; /* Sets white space to nowrap. */
+  clip-path: inset(50%); /* Sets clip path to inset(50%). */
+} /* Ends the current style rule. */
 
-@media (max-width: 760px) {
-  .products-catalog {
-    min-height: 0;
-    padding: 18px 16px 36px;
-  }
+@media (max-width: 760px) { /* Applies the styles below under this rule. */
+  .products-catalog { /* Styles matching .products-catalog. */
+    min-height: 0; /* Sets min height to 0. */
+    padding: 18px 16px 36px; /* Sets space inside the element to 18px 16px 36px. */
+  } /* Ends the current style rule. */
 
-  .products-topline {
-    min-height: 118px;
-    align-items: flex-start;
-  }
+  .products-topline { /* Styles matching .products-topline. */
+    min-height: 118px; /* Sets min height to 118px. */
+    align-items: flex-start; /* Sets align items to flex-start. */
+  } /* Ends the current style rule. */
 
-  .products-topline h1 {
-    margin-top: 6px;
-    font-size: 22px;
-  }
+  .products-topline h1 { /* Styles matching .products-topline h1. */
+    margin-top: 6px; /* Sets margin top to 6px. */
+    font-size: 22px; /* Sets font size to 22px. */
+  } /* Ends the current style rule. */
 
-  .product-search {
-    top: 54px;
-    right: 50%;
-    width: min(300px, 100%);
-    transform: translateX(50%);
-  }
+  .product-search { /* Styles matching .product-search. */
+    top: 54px; /* Sets top to 54px. */
+    right: 50%; /* Sets right to 50%. */
+    width: min(300px, 100%); /* Sets the width to min(300px, 100%). */
+    transform: translateX(50%); /* Moves or scales the element to translateX(50%). */
+  } /* Ends the current style rule. */
 
-  .products-layout {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
+  .products-layout { /* Styles matching .products-layout. */
+    grid-template-columns: 1fr; /* Sets grid template columns to 1fr. */
+    gap: 12px; /* Sets space between children to 12px. */
+  } /* Ends the current style rule. */
 
-  .category-rail {
-    flex-direction: row;
-    gap: 7px;
-    overflow-x: auto;
-    padding: 0 0 4px;
-  }
+  .category-rail { /* Styles matching .category-rail. */
+    flex-direction: row; /* Sets flex direction to row. */
+    gap: 7px; /* Sets space between children to 7px. */
+    overflow-x: auto; /* Sets overflow x to auto. */
+    padding: 0 0 4px; /* Sets space inside the element to 0 0 4px. */
+  } /* Ends the current style rule. */
 
-  .category-rail button {
-    width: auto;
-    min-width: 48px;
-    min-height: 30px;
-    padding: 0 9px;
-    writing-mode: initial;
-    transform: none;
-  }
+  .category-rail button { /* Styles matching .category-rail button. */
+    width: auto; /* Sets the width to auto. */
+    min-width: 48px; /* Sets min width to 48px. */
+    min-height: 30px; /* Sets min height to 30px. */
+    padding: 0 9px; /* Sets space inside the element to 0 9px. */
+    writing-mode: initial; /* Sets writing mode to initial. */
+    transform: none; /* Moves or scales the element to none. */
+  } /* Ends the current style rule. */
 
-  .products-toolbar {
-    min-height: 32px;
-  }
+  .products-toolbar { /* Styles matching .products-toolbar. */
+    min-height: 32px; /* Sets min height to 32px. */
+  } /* Ends the current style rule. */
 
-  .product-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px 12px;
-  }
+  .product-grid { /* Styles matching .product-grid. */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Sets grid template columns to repeat(2, minmax(0, 1fr)). */
+    gap: 16px 12px; /* Sets space between children to 16px 12px. */
+  } /* Ends the current style rule. */
 
-  .family-brands {
-    min-height: 0;
-    padding: 38px 20px;
-  }
+  .family-brands { /* Styles matching .family-brands. */
+    min-height: 0; /* Sets min height to 0. */
+    padding: 38px 20px; /* Sets space inside the element to 38px 20px. */
+  } /* Ends the current style rule. */
 
-  .family-brand-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-  }
+  .family-brand-grid { /* Styles matching .family-brand-grid. */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* Sets grid template columns to repeat(2, minmax(0, 1fr)). */
+    gap: 16px; /* Sets space between children to 16px. */
+  } /* Ends the current style rule. */
 
-  .family-brand {
-    height: 180px;
-  }
+  .family-brand { /* Styles matching .family-brand. */
+    height: 180px; /* Sets the height to 180px. */
+  } /* Ends the current style rule. */
 
-  .restaurant-address {
-    min-height: 0;
-    padding: 38px 20px;
-  }
+  .restaurant-address { /* Styles matching .restaurant-address. */
+    min-height: 0; /* Sets min height to 0. */
+    padding: 38px 20px; /* Sets space inside the element to 38px 20px. */
+  } /* Ends the current style rule. */
 
-  .restaurant-address iframe {
-    height: 280px;
-  }
-}
+  .restaurant-address iframe { /* Styles matching .restaurant-address iframe. */
+    height: 280px; /* Sets the height to 280px. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
-@media (max-width: 380px) {
-  .product-grid {
-    grid-template-columns: 1fr;
-  }
-}
+@media (max-width: 380px) { /* Applies the styles below under this rule. */
+  .product-grid { /* Styles matching .product-grid. */
+    grid-template-columns: 1fr; /* Sets grid template columns to 1fr. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
 
 /** ChosenProduct **/
 
-.products-page .chosen-product {
-  position: relative;
-  width: 100%;
-  height: auto;
-  background: #f8f8ff;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
+.products-page .chosen-product { /* Styles matching .products-page .chosen-product. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .product-container {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  margin-top: 80px;
-  margin-bottom: 150px;
-}
+.products-page .chosen-product .product-container { /* Styles matching .products-page .chosen-product .product-conta. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  margin-top: 80px; /* Sets margin top to 80px. */
+  margin-bottom: 150px; /* Sets margin bottom to 150px. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .chosen-product-slider {
-  position: relative;
-  width: 48%;
-  height: 480px;
-  background: #ffffff;
-  box-shadow: 9px 13px 14px 5px rgba(0, 0, 0, 0.25),
+.products-page .chosen-product .chosen-product-slider { /* Styles matching .products-page .chosen-product .chosen-produc. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  width: 48%; /* Sets the width to 48%. */
+  height: 480px; /* Sets the height to 480px. */
+  background: #ffffff; /* Sets the background to #ffffff. */
+  box-shadow: 9px 13px 14px 5px rgba(0, 0, 0, 0.25), /* Sets box shadow to 9px 13px 14px 5px rgba(0, 0, 0, 0.25),. */
     inset -1px 2px 10px 3px rgba(0, 0, 0, 0.25);
-  border-radius: 16px;
-  overflow: hidden;
-}
+  border-radius: 16px; /* Sets border radius to 16px. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .product-photo-arrow {
-  position: absolute;
-  z-index: 5;
-  top: 50%;
-  display: grid;
-  width: 48px;
-  height: 64px;
-  padding: 0;
-  place-items: center;
-  transform: translateY(-50%);
-  border: 0;
-  border-radius: 8px;
-  background: transparent;
-  color: #fff;
-  font-size: 56px;
-  font-weight: 300;
-  line-height: 1;
-  cursor: pointer;
-  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.6);
-}
+.products-page .chosen-product .product-photo-arrow { /* Styles matching .products-page .chosen-product .product-photo. */
+  position: absolute; /* Chooses how the element is positioned to absolute. */
+  z-index: 5; /* Sets z index to 5. */
+  top: 50%; /* Sets top to 50%. */
+  display: grid; /* Chooses the layout mode to grid. */
+  width: 48px; /* Sets the width to 48px. */
+  height: 64px; /* Sets the height to 64px. */
+  padding: 0; /* Sets space inside the element to 0. */
+  place-items: center; /* Sets place items to center. */
+  transform: translateY(-50%); /* Moves or scales the element to translateY(-50%). */
+  border: 0; /* Sets the outline to 0. */
+  border-radius: 8px; /* Sets border radius to 8px. */
+  background: transparent; /* Sets the background to transparent. */
+  color: #fff; /* Sets the text color to #fff. */
+  font-size: 56px; /* Sets font size to 56px. */
+  font-weight: 300; /* Sets font weight to 300. */
+  line-height: 1; /* Sets line height to 1. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.6); /* Sets text shadow to 0 1px 5px rgba(0, 0, 0, 0.6). */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .product-photo-arrow:hover {
-  background: rgba(0, 0, 0, 0.2);
-}
+.products-page .chosen-product .product-photo-arrow:hover { /* Styles matching .products-page .chosen-product .product-photo. */
+  background: rgba(0, 0, 0, 0.2); /* Sets the background to rgba(0, 0, 0, 0.2). */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .product-photo-arrow-prev {
-  left: 12px;
-}
+.products-page .chosen-product .product-photo-arrow-prev { /* Styles matching .products-page .chosen-product .product-photo. */
+  left: 12px; /* Sets left to 12px. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .product-photo-arrow-next {
-  right: 12px;
-}
+.products-page .chosen-product .product-photo-arrow-next { /* Styles matching .products-page .chosen-product .product-photo. */
+  right: 12px; /* Sets right to 12px. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .chosen-product-slider .swiper-area {
-  --swiper-navigation-color: #fff;
-  --swiper-pagination-color: #fff;
-  width: 100%;
-  height: 100%;
-}
+.products-page .chosen-product .chosen-product-slider .swiper-area { /* Styles matching .products-page .chosen-product .chosen-produc. */
+  --swiper-navigation-color: #fff; /* Sets   swiper navigation color to #fff. */
+  --swiper-pagination-color: #fff; /* Sets   swiper pagination color to #fff. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+} /* Ends the current style rule. */
 
 .products-page
   .chosen-product
   .chosen-product-slider
   .swiper-area
-  .slider-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
+  .slider-image { /* Styles matching .slider-image. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  object-fit: cover; /* Sets object fit to cover. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .chosen-product-info {
-  padding: 30px 40px;
-  width: 49%;
-  height: 480px;
-  display: flex;
-  background: #ffffff;
-  box-shadow: 9px 13px 14px 5px rgba(0, 0, 0, 0.25),
+.products-page .chosen-product .chosen-product-info { /* Styles matching .products-page .chosen-product .chosen-produc. */
+  padding: 30px 40px; /* Sets space inside the element to 30px 40px. */
+  width: 49%; /* Sets the width to 49%. */
+  height: 480px; /* Sets the height to 480px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  background: #ffffff; /* Sets the background to #ffffff. */
+  box-shadow: 9px 13px 14px 5px rgba(0, 0, 0, 0.25), /* Sets box shadow to 9px 13px 14px 5px rgba(0, 0, 0, 0.25),. */
     inset -1px 2px 10px 3px rgba(0, 0, 0, 0.25);
-  border-radius: 16px;
-}
+  border-radius: 16px; /* Sets border radius to 16px. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .chosen-product-info .info-box {
-  width: 100%;
-  height: auto;
-  display: flex;
-  flex-direction: column;
-}
+.products-page .chosen-product .chosen-product-info .info-box { /* Styles matching .products-page .chosen-product .chosen-produc. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .info-box .product-name {
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 600;
-  font-size: 30px;
-  line-height: 36px;
-  color: #000000;
-}
+.products-page .chosen-product .info-box .product-name { /* Styles matching .products-page .chosen-product .info-box .pro. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 600; /* Sets font weight to 600. */
+  font-size: 30px; /* Sets font size to 30px. */
+  line-height: 36px; /* Sets line height to 36px. */
+  color: #000000; /* Sets the text color to #000000. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .info-box .resto-name {
-  margin-top: 16px;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 600;
-  font-size: 17px;
-  line-height: 15px;
-  color: #979797;
-}
+.products-page .chosen-product .info-box .resto-name { /* Styles matching .products-page .chosen-product .info-box .res. */
+  margin-top: 16px; /* Sets margin top to 16px. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 600; /* Sets font weight to 600. */
+  font-size: 17px; /* Sets font size to 17px. */
+  line-height: 15px; /* Sets line height to 15px. */
+  color: #979797; /* Sets the text color to #979797. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .info-box .rating-box {
-  margin-top: 20px;
-  width: 100%;
-  height: auto;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-}
+.products-page .chosen-product .info-box .rating-box { /* Styles matching .products-page .chosen-product .info-box .rat. */
+  margin-top: 20px; /* Sets margin top to 20px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .rating-box .star-box {
-  width: auto;
-  height: auto;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
+.products-page .chosen-product .rating-box .star-box { /* Styles matching .products-page .chosen-product .rating-box .s. */
+  width: auto; /* Sets the width to auto. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .rating-box .evaluation-box {
-  width: auto;
-  height: auto;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
+.products-page .chosen-product .rating-box .evaluation-box { /* Styles matching .products-page .chosen-product .rating-box .e. */
+  width: auto; /* Sets the width to auto. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .rating-box .evaluation-box .product-view {
-  display: flex;
-  align-items: center;
-}
+.products-page .chosen-product .rating-box .evaluation-box .product-view { /* Styles matching .products-page .chosen-product .rating-box .e. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .info-box .product-desc {
-  height: 112px;
-  margin-top: 30px;
-  margin-bottom: 30px;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 600;
-  font-size: 18px;
-  line-height: 22px;
-  color: #000000;
-}
+.products-page .chosen-product .info-box .product-desc { /* Styles matching .products-page .chosen-product .info-box .pro. */
+  height: 112px; /* Sets the height to 112px. */
+  margin-top: 30px; /* Sets margin top to 30px. */
+  margin-bottom: 30px; /* Sets margin bottom to 30px. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 600; /* Sets font weight to 600. */
+  font-size: 18px; /* Sets font size to 18px. */
+  line-height: 22px; /* Sets line height to 22px. */
+  color: #000000; /* Sets the text color to #000000. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .product-divider {
-  width: 100%;
-  height: 1px;
-  flex: 0 0 1px;
-  background: #000;
-}
+.products-page .chosen-product .product-divider { /* Styles matching .products-page .chosen-product .product-divid. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 1px; /* Sets the height to 1px. */
+  flex: 0 0 1px; /* Sets flex to 0 0 1px. */
+  background: #000; /* Sets the background to #000. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .info-box .product-price {
-  margin-top: 20px;
-  margin-bottom: 20px;
-  width: 100%;
-  height: auto;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-}
+.products-page .chosen-product .info-box .product-price { /* Styles matching .products-page .chosen-product .info-box .pro. */
+  margin-top: 20px; /* Sets margin top to 20px. */
+  margin-bottom: 20px; /* Sets margin bottom to 20px. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .product-price span {
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 600;
-  font-size: 25px;
-  line-height: 22px;
-  color: #000000;
-}
+.products-page .chosen-product .product-price span { /* Styles matching .products-page .chosen-product .product-price. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 600; /* Sets font weight to 600. */
+  font-size: 25px; /* Sets font size to 25px. */
+  line-height: 22px; /* Sets line height to 22px. */
+  color: #000000; /* Sets the text color to #000000. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .button-box {
-  width: 100%;
-  height: auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+.products-page .chosen-product .button-box { /* Styles matching .products-page .chosen-product .button-box. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .button-box button {
-  width: 230px;
-  height: 44px;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 600;
-  font-size: 15px;
-  line-height: 22px;
-  color: #f8f8ff;
-}
+.products-page .chosen-product .button-box button { /* Styles matching .products-page .chosen-product .button-box bu. */
+  width: 230px; /* Sets the width to 230px. */
+  height: 44px; /* Sets the height to 44px. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 600; /* Sets font weight to 600. */
+  font-size: 15px; /* Sets font size to 15px. */
+  line-height: 22px; /* Sets line height to 22px. */
+  color: #f8f8ff; /* Sets the text color to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.products-page .chosen-product .title {
-  font-family: "Dancing Script";
-  font-style: normal;
-  font-weight: 700;
-  font-size: 36px;
-  line-height: 43px;
-  margin-top: 40px;
-}
+.products-page .chosen-product .title { /* Styles matching .products-page .chosen-product .title. */
+  font-family: "Dancing Script"; /* Sets font family to "Dancing Script". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 700; /* Sets font weight to 700. */
+  font-size: 36px; /* Sets font size to 36px. */
+  line-height: 43px; /* Sets line height to 43px. */
+  margin-top: 40px; /* Sets margin top to 40px. */
+} /* Ends the current style rule. */
 
-@media (max-width: 760px) {
-  .products-page .chosen-product .product-container {
-    flex-direction: column;
-    gap: 24px;
-    margin-top: 32px;
-    margin-bottom: 48px;
-  }
+@media (max-width: 760px) { /* Applies the styles below under this rule. */
+  .products-page .chosen-product .product-container { /* Styles matching .products-page .chosen-product .product-conta. */
+    flex-direction: column; /* Sets flex direction to column. */
+    gap: 24px; /* Sets space between children to 24px. */
+    margin-top: 32px; /* Sets margin top to 32px. */
+    margin-bottom: 48px; /* Sets margin bottom to 48px. */
+  } /* Ends the current style rule. */
 
   .products-page .chosen-product .chosen-product-slider,
-  .products-page .chosen-product .chosen-product-info {
-    box-sizing: border-box;
-    width: 100%;
-    height: auto;
-    min-height: 360px;
-  }
+  .products-page .chosen-product .chosen-product-info { /* Styles matching .products-page .chosen-product .chosen-produc. */
+    box-sizing: border-box; /* Sets box sizing to border-box. */
+    width: 100%; /* Sets the width to 100%. */
+    height: auto; /* Sets the height to auto. */
+    min-height: 360px; /* Sets min height to 360px. */
+  } /* Ends the current style rule. */
 
-  .products-page .chosen-product .chosen-product-slider .swiper-area {
-    min-height: 360px;
-  }
+  .products-page .chosen-product .chosen-product-slider .swiper-area { /* Styles matching .products-page .chosen-product .chosen-produc. */
+    min-height: 360px; /* Sets min height to 360px. */
+  } /* Ends the current style rule. */
 
-  .products-page .chosen-product .chosen-product-info {
-    padding: 24px;
-  }
+  .products-page .chosen-product .chosen-product-info { /* Styles matching .products-page .chosen-product .chosen-produc. */
+    padding: 24px; /* Sets space inside the element to 24px. */
+  } /* Ends the current style rule. */
 
-  .products-page .chosen-product .info-box .product-desc {
-    height: auto;
-    min-height: 72px;
-  }
-}
+  .products-page .chosen-product .info-box .product-desc { /* Styles matching .products-page .chosen-product .info-box .pro. */
+    height: auto; /* Sets the height to auto. */
+    min-height: 72px; /* Sets min height to 72px. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */

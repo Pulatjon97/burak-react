@@ -1,94 +1,94 @@
-.foot-desc-txt {
-  margin-top: 22px;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 34px;
-  color: #e3c08d;
-}
+.foot-desc-txt { /* Styles matching .foot-desc-txt. */
+  margin-top: 22px; /* Sets margin top to 22px. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 16px; /* Sets font size to 16px. */
+  line-height: 34px; /* Sets line height to 34px. */
+  color: #e3c08d; /* Sets the text color to #e3c08d. */
+} /* Ends the current style rule. */
 
-.sns-context {
-  margin-top: 17px;
-  width: 137px;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-}
+.sns-context { /* Styles matching .sns-context. */
+  margin-top: 17px; /* Sets margin top to 17px. */
+  width: 137px; /* Sets the width to 137px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+} /* Ends the current style rule. */
 
-.foot-category-title {
-  width: 106px;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 600;
-  font-size: 24px;
-  line-height: 34px;
-  color: #c5c8c9;
-}
+.foot-category-title { /* Styles matching .foot-category-title. */
+  width: 106px; /* Sets the width to 106px. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 600; /* Sets font weight to 600. */
+  font-size: 24px; /* Sets font size to 24px. */
+  line-height: 34px; /* Sets line height to 34px. */
+  color: #c5c8c9; /* Sets the text color to #c5c8c9. */
+} /* Ends the current style rule. */
 
-.foot-category-link {
-  margin-top: 20px;
-  height: 170px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  height: 170px;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 34px;
-}
+.foot-category-link { /* Styles matching .foot-category-link. */
+  margin-top: 20px; /* Sets margin top to 20px. */
+  height: 170px; /* Sets the height to 170px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  height: 170px; /* Sets the height to 170px. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 16px; /* Sets font size to 16px. */
+  line-height: 34px; /* Sets line height to 34px. */
+} /* Ends the current style rule. */
 
-.foot-category-link a {
-  color: #e3c08d;
-  text-decoration: none;
-  cursor: pointer;
-}
+.foot-category-link a { /* Styles matching .foot-category-link a. */
+  color: #e3c08d; /* Sets the text color to #e3c08d. */
+  text-decoration: none; /* Sets text decoration to none. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+} /* Ends the current style rule. */
 
-.find-us {
-  display: flex;
-  flex-direction: row;
-}
+.find-us { /* Styles matching .find-us. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+} /* Ends the current style rule. */
 
-.find-us span {
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 700;
-  font-size: 18px;
-  line-height: 34px;
-  color: #c5c8c9;
-}
+.find-us span { /* Styles matching .find-us span. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 700; /* Sets font weight to 700. */
+  font-size: 18px; /* Sets font size to 18px. */
+  line-height: 34px; /* Sets line height to 34px. */
+  color: #c5c8c9; /* Sets the text color to #c5c8c9. */
+} /* Ends the current style rule. */
 
-.find-us div {
-  margin-left: 10px;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 34px;
-  color: #e3c08d;
-}
+.find-us div { /* Styles matching .find-us div. */
+  margin-left: 10px; /* Sets margin left to 10px. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 16px; /* Sets font size to 16px. */
+  line-height: 34px; /* Sets line height to 34px. */
+  color: #e3c08d; /* Sets the text color to #e3c08d. */
+} /* Ends the current style rule. */
 
-.copyright-txt {
-  margin-top: 17px;
-  font-family: "Poppins";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 34px;
-  color: #e3c08d;
-}
+.copyright-txt { /* Styles matching .copyright-txt. */
+  margin-top: 17px; /* Sets margin top to 17px. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 16px; /* Sets font size to 16px. */
+  line-height: 34px; /* Sets line height to 34px. */
+  color: #e3c08d; /* Sets the text color to #e3c08d. */
+} /* Ends the current style rule. */
 
-.foot-category-title:after {
-  display: block;
-  content: "";
-  border-bottom: solid 2px #d7b686;
-  transform: scaleX(0);
-  transition: transform 250ms ease-in-out;
-  transform-origin: 0% 50%;
-}
+.foot-category-title:after { /* Styles matching .foot-category-title:after. */
+  display: block; /* Chooses the layout mode to block. */
+  content: ""; /* Sets content to "". */
+  border-bottom: solid 2px #d7b686; /* Sets border bottom to solid 2px #d7b686. */
+  transform: scaleX(0); /* Moves or scales the element to scaleX(0). */
+  transition: transform 250ms ease-in-out; /* Animates style changes to transform 250ms ease-in-out. */
+  transform-origin: 0% 50%; /* Sets transform origin to 0% 50%. */
+} /* Ends the current style rule. */
 
-.foot-category-title:hover:after {
-  transform: scaleX(1);
-}
+.foot-category-title:hover:after { /* Styles matching .foot-category-title:hover:after. */
+  transform: scaleX(1); /* Moves or scales the element to scaleX(1). */
+} /* Ends the current style rule. */

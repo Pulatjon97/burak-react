@@ -1,1 +1,1 @@
-declare module "*.css";
+declare module "*.css"; // Continues the current program step.

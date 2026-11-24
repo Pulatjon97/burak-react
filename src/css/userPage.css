@@ -1,337 +1,337 @@
-.user-page {
-	width: 100%;
-	height: auto;
-	display: flex;
-	background: #f8f8ff;
-}
+.user-page { /* Styles matching .user-page. */
+	width: 100%; /* Sets the width to 100%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	background: #f8f8ff; /* Sets the background to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.user-page .css-heg063-MuiTabs-flexContainer {
-	flex-direction: column;
-}
+.user-page .css-heg063-MuiTabs-flexContainer { /* Styles matching .user-page .css-heg063-MuiTabs-flexContainer. */
+	flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.user-page .css-mn3ro6-MuiTabs-indicator {
-	height: 0px;
-	width: 0px;
-}
+.user-page .css-mn3ro6-MuiTabs-indicator { /* Styles matching .user-page .css-mn3ro6-MuiTabs-indicator. */
+	height: 0px; /* Sets the height to 0px. */
+	width: 0px; /* Sets the width to 0px. */
+} /* Ends the current style rule. */
 
-.user-page .css-1ujnqem-MuiTabs-root {
-	width: 100%;
-}
+.user-page .css-1ujnqem-MuiTabs-root { /* Styles matching .user-page .css-1ujnqem-MuiTabs-root. */
+	width: 100%; /* Sets the width to 100%. */
+} /* Ends the current style rule. */
 
-.user-page .my-page-frame {
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: row;
-	padding: 50px 0 50px 0;
-}
+.user-page .my-page-frame { /* Styles matching .user-page .my-page-frame. */
+	width: 100%; /* Sets the width to 100%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: row; /* Sets flex direction to row. */
+	padding: 50px 0 50px 0; /* Sets space inside the element to 50px 0 50px 0. */
+} /* Ends the current style rule. */
 
-.my-page-frame .my-page-left {
-	width: 70%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-}
+.my-page-frame .my-page-left { /* Styles matching .my-page-frame .my-page-left. */
+	width: 70%; /* Sets the width to 70%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.my-page-left .menu-name {
-	width: 100%;
-	height: 70px;
-	display: flex;
-	justify-content: center;
-	border-bottom: 1px solid #f8f8ff;
-	font-family: 'Poppins';
-	font-style: normal;
-	font-weight: 600;
-	font-size: 45px;
-	color: #343434;
-}
+.my-page-left .menu-name { /* Styles matching .my-page-left .menu-name. */
+	width: 100%; /* Sets the width to 100%. */
+	height: 70px; /* Sets the height to 70px. */
+	display: flex; /* Chooses the layout mode to flex. */
+	justify-content: center; /* Sets justify content to center. */
+	border-bottom: 1px solid #f8f8ff; /* Sets border bottom to 1px solid #f8f8ff. */
+	font-family: 'Poppins'; /* Sets font family to 'Poppins'. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 600; /* Sets font weight to 600. */
+	font-size: 45px; /* Sets font size to 45px. */
+	color: #343434; /* Sets the text color to #343434. */
+} /* Ends the current style rule. */
 
-.my-page-left .menu-content {
-	margin-top: 10px;
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-}
+.my-page-left .menu-content { /* Styles matching .my-page-left .menu-content. */
+	margin-top: 10px; /* Sets margin top to 10px. */
+	width: 100%; /* Sets the width to 100%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.my-page-left .write-content {
-	margin-top: 10px;
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-}
+.my-page-left .write-content { /* Styles matching .my-page-left .write-content. */
+	margin-top: 10px; /* Sets margin top to 10px. */
+	width: 100%; /* Sets the width to 100%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.user-page .menu-content .post-content {
-	margin-top: 10px;
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-}
+.user-page .menu-content .post-content { /* Styles matching .user-page .menu-content .post-content. */
+	margin-top: 10px; /* Sets margin top to 10px. */
+	width: 100%; /* Sets the width to 100%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.my-page-frame .my-page-right {
-	margin-left: 30px;
-	width: 30%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-}
+.my-page-frame .my-page-right { /* Styles matching .my-page-frame .my-page-right. */
+	margin-left: 30px; /* Sets margin left to 30px. */
+	width: 30%; /* Sets the width to 30%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.user-page .order-info-box {
-	position: relative;
-	padding: 20px;
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	background: #f6f2ff;
-	box-shadow: 15px 14px 4px rgba(0, 0, 0, 0.25), inset -1px 0px 16px 13px rgb(24 23 112 / 20%);
-	border-radius: 16px;
-}
+.user-page .order-info-box { /* Styles matching .user-page .order-info-box. */
+	position: relative; /* Chooses how the element is positioned to relative. */
+	padding: 20px; /* Sets space inside the element to 20px. */
+	width: 100%; /* Sets the width to 100%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+	align-items: center; /* Sets align items to center. */
+	background: #f6f2ff; /* Sets the background to #f6f2ff. */
+	box-shadow: 15px 14px 4px rgba(0, 0, 0, 0.25), inset -1px 0px 16px 13px rgb(24 23 112 / 20%); /* Sets box shadow to 15px 14px 4px rgba(0, 0, 0, 0.25), inset -1px. */
+	border-radius: 16px; /* Sets border radius to 16px. */
+} /* Ends the current style rule. */
 
-.user-page .order-info-box .settings-btn {
-	position: absolute;
-	top: 6%;
-	right: 19%;
-	cursor: pointer;
-}
+.user-page .order-info-box .settings-btn { /* Styles matching .user-page .order-info-box .settings-btn. */
+	position: absolute; /* Chooses how the element is positioned to absolute. */
+	top: 6%; /* Sets top to 6%. */
+	right: 19%; /* Sets right to 19%. */
+	cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+} /* Ends the current style rule. */
 
-.user-page .order-info-box .order-user-img {
-	position: relative;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-}
+.user-page .order-info-box .order-user-img { /* Styles matching .user-page .order-info-box .order-user-img. */
+	position: relative; /* Chooses how the element is positioned to relative. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+	align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.user-page .order-info-box .order-user-img .order-user-avatar {
-	width: 150px;
-	height: 150px;
-	filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
-	border-radius: 37px;
-}
+.user-page .order-info-box .order-user-img .order-user-avatar { /* Styles matching .user-page .order-info-box .order-user-img .o. */
+	width: 150px; /* Sets the width to 150px. */
+	height: 150px; /* Sets the height to 150px. */
+	filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25)); /* Sets filter to drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25)). */
+	border-radius: 37px; /* Sets border radius to 37px. */
+} /* Ends the current style rule. */
 
-.user-page .order-info-box .order-user-icon-box {
-	position: absolute;
-	padding: 5px;
-	width: 37px;
-	height: 37px;
-	top: 81%;
-	right: 0;
-	display: flex;
-	background: rgb(209 209 209 / 33%);
-	border-radius: 37px;
-}
+.user-page .order-info-box .order-user-icon-box { /* Styles matching .user-page .order-info-box .order-user-icon-b. */
+	position: absolute; /* Chooses how the element is positioned to absolute. */
+	padding: 5px; /* Sets space inside the element to 5px. */
+	width: 37px; /* Sets the width to 37px. */
+	height: 37px; /* Sets the height to 37px. */
+	top: 81%; /* Sets top to 81%. */
+	right: 0; /* Sets right to 0. */
+	display: flex; /* Chooses the layout mode to flex. */
+	background: rgb(209 209 209 / 33%); /* Sets the background to rgb(209 209 209 / 33%). */
+	border-radius: 37px; /* Sets border radius to 37px. */
+} /* Ends the current style rule. */
 
-.user-page .order-info-box .order-user-name {
-	margin-top: 10px;
-	font-family: 'Commissioner';
-	font-style: normal;
-	font-weight: 500;
-	font-size: 28px;
-	line-height: 36px;
-	color: #08090d;
-}
+.user-page .order-info-box .order-user-name { /* Styles matching .user-page .order-info-box .order-user-name. */
+	margin-top: 10px; /* Sets margin top to 10px. */
+	font-family: 'Commissioner'; /* Sets font family to 'Commissioner'. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 500; /* Sets font weight to 500. */
+	font-size: 28px; /* Sets font size to 28px. */
+	line-height: 36px; /* Sets line height to 36px. */
+	color: #08090d; /* Sets the text color to #08090d. */
+} /* Ends the current style rule. */
 
-.user-page .order-info-box .order-user-prof {
-	font-family: 'Commissioner';
-	font-style: normal;
-	font-weight: 500;
-	font-size: 20px;
-	line-height: 36px;
-	color: #a1a1a1;
-}
+.user-page .order-info-box .order-user-prof { /* Styles matching .user-page .order-info-box .order-user-prof. */
+	font-family: 'Commissioner'; /* Sets font family to 'Commissioner'. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 500; /* Sets font weight to 500. */
+	font-size: 20px; /* Sets font size to 20px. */
+	line-height: 36px; /* Sets line height to 36px. */
+	color: #a1a1a1; /* Sets the text color to #a1a1a1. */
+} /* Ends the current style rule. */
 
-.user-page .order-info-box .user-media-box {
-	margin-top: 10px;
-	width: 60%;
-	display: flex;
-	flex-direction: row;
-	justify-content: space-between;
-}
+.user-page .order-info-box .user-media-box { /* Styles matching .user-page .order-info-box .user-media-box. */
+	margin-top: 10px; /* Sets margin top to 10px. */
+	width: 60%; /* Sets the width to 60%. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: row; /* Sets flex direction to row. */
+	justify-content: space-between; /* Sets justify content to space-between. */
+} /* Ends the current style rule. */
 
-.user-page .order-info-box .user-desc {
-	margin-top: 30px;
-	width: 90%;
-	display: flex;
-	justify-content: center;
-	font-family: 'DM Sans';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 16px;
-	line-height: 24px;
-	color: #616164;
-}
+.user-page .order-info-box .user-desc { /* Styles matching .user-page .order-info-box .user-desc. */
+	margin-top: 30px; /* Sets margin top to 30px. */
+	width: 90%; /* Sets the width to 90%. */
+	display: flex; /* Chooses the layout mode to flex. */
+	justify-content: center; /* Sets justify content to center. */
+	font-family: 'DM Sans'; /* Sets font family to 'DM Sans'. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 400; /* Sets font weight to 400. */
+	font-size: 16px; /* Sets font size to 16px. */
+	line-height: 24px; /* Sets line height to 24px. */
+	color: #616164; /* Sets the text color to #616164. */
+} /* Ends the current style rule. */
 
-.user-page .order-info-box .css-1e3kzd4-MuiButtonBase-root-MuiButton-root {
-	margin-top: 15px;
-	min-width: 90%;
-	height: 44px;
-	text-transform: capitalize;
-	font-style: normal;
-	font-weight: 600;
-	font-size: 25px;
-	line-height: 38px;
-	color: #343434;
-}
+.user-page .order-info-box .css-1e3kzd4-MuiButtonBase-root-MuiButton-root { /* Styles matching .user-page .order-info-box .css-1e3kzd4-MuiBu. */
+	margin-top: 15px; /* Sets margin top to 15px. */
+	min-width: 90%; /* Sets min width to 90%. */
+	height: 44px; /* Sets the height to 44px. */
+	text-transform: capitalize; /* Sets text transform to capitalize. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 600; /* Sets font weight to 600. */
+	font-size: 25px; /* Sets font size to 25px. */
+	line-height: 38px; /* Sets line height to 38px. */
+	color: #343434; /* Sets the text color to #343434. */
+} /* Ends the current style rule. */
 
-.user-page .menu-box img {
-	width: 25px;
-}
+.user-page .menu-box img { /* Styles matching .user-page .menu-box img. */
+	width: 25px; /* Sets the width to 25px. */
+} /* Ends the current style rule. */
 
-.user-page .menu-box span {
-	margin-left: 30px;
-	font-family: 'Poppins';
-	font-style: normal;
-	font-weight: 600;
-	font-size: 25px;
-	line-height: 38px;
-	color: #000000;
-}
+.user-page .menu-box span { /* Styles matching .user-page .menu-box span. */
+	margin-left: 30px; /* Sets margin left to 30px. */
+	font-family: 'Poppins'; /* Sets font family to 'Poppins'. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 600; /* Sets font weight to 600. */
+	font-size: 25px; /* Sets font size to 25px. */
+	line-height: 38px; /* Sets line height to 38px. */
+	color: #000000; /* Sets the text color to #000000. */
+} /* Ends the current style rule. */
 
-.user-page .settings {
-	width: 95%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-}
+.user-page .settings { /* Styles matching .user-page .settings. */
+	width: 95%; /* Sets the width to 95%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.user-page .settings .input-frame {
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: row;
-	justify-content: space-between;
-}
+.user-page .settings .input-frame { /* Styles matching .user-page .settings .input-frame. */
+	width: 100%; /* Sets the width to 100%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: row; /* Sets flex direction to row. */
+	justify-content: space-between; /* Sets justify content to space-between. */
+} /* Ends the current style rule. */
 
-.user-page .settings .short-input {
-	width: 49%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-}
+.user-page .settings .short-input { /* Styles matching .user-page .settings .short-input. */
+	width: 49%; /* Sets the width to 49%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.user-page .settings .long-input {
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-}
-.user-page .settings .spec-label {
-	font-family: 'Source Serif Pro';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 16px;
-	line-height: 25px;
-	color: #f8f8ff;
-}
+.user-page .settings .long-input { /* Styles matching .user-page .settings .long-input. */
+	width: 100%; /* Sets the width to 100%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
+.user-page .settings .spec-label { /* Styles matching .user-page .settings .spec-label. */
+	font-family: 'Source Serif Pro'; /* Sets font family to 'Source Serif Pro'. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 400; /* Sets font weight to 400. */
+	font-size: 16px; /* Sets font size to 16px. */
+	line-height: 25px; /* Sets line height to 25px. */
+	color: #f8f8ff; /* Sets the text color to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.user-page .settings .spec-input {
-	position: relative;
-	margin-top: 10px;
-	padding-left: 20px;
-	width: 100%;
-	height: 54px;
-	border: none;
-	background: #f7f7f7;
-	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-	border-radius: 5px;
-	font-family: 'GT Walsheim Pro';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 15px;
-	line-height: 26px;
-	color: #4f547b;
-}
+.user-page .settings .spec-input { /* Styles matching .user-page .settings .spec-input. */
+	position: relative; /* Chooses how the element is positioned to relative. */
+	margin-top: 10px; /* Sets margin top to 10px. */
+	padding-left: 20px; /* Sets padding left to 20px. */
+	width: 100%; /* Sets the width to 100%. */
+	height: 54px; /* Sets the height to 54px. */
+	border: none; /* Sets the outline to none. */
+	background: #f7f7f7; /* Sets the background to #f7f7f7. */
+	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25); /* Sets box shadow to 0px 4px 4px rgba(0, 0, 0, 0.25). */
+	border-radius: 5px; /* Sets border radius to 5px. */
+	font-family: 'GT Walsheim Pro'; /* Sets font family to 'GT Walsheim Pro'. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 400; /* Sets font weight to 400. */
+	font-size: 15px; /* Sets font size to 15px. */
+	line-height: 26px; /* Sets line height to 26px. */
+	color: #4f547b; /* Sets the text color to #4f547b. */
+} /* Ends the current style rule. */
 
-.user-page .settings .spec-textarea {
-	position: relative;
-	margin-top: 10px;
-	padding: 20px;
-	width: 100%;
-	height: 200px;
-	border: none;
-	background: #f7f7f7;
-	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-	border-radius: 5px;
-	font-family: 'GT Walsheim Pro';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 15px;
-	line-height: 26px;
-	color: #4f547b;
-}
+.user-page .settings .spec-textarea { /* Styles matching .user-page .settings .spec-textarea. */
+	position: relative; /* Chooses how the element is positioned to relative. */
+	margin-top: 10px; /* Sets margin top to 10px. */
+	padding: 20px; /* Sets space inside the element to 20px. */
+	width: 100%; /* Sets the width to 100%. */
+	height: 200px; /* Sets the height to 200px. */
+	border: none; /* Sets the outline to none. */
+	background: #f7f7f7; /* Sets the background to #f7f7f7. */
+	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25); /* Sets box shadow to 0px 4px 4px rgba(0, 0, 0, 0.25). */
+	border-radius: 5px; /* Sets border radius to 5px. */
+	font-family: 'GT Walsheim Pro'; /* Sets font family to 'GT Walsheim Pro'. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 400; /* Sets font weight to 400. */
+	font-size: 15px; /* Sets font size to 15px. */
+	line-height: 26px; /* Sets line height to 26px. */
+	color: #4f547b; /* Sets the text color to #4f547b. */
+} /* Ends the current style rule. */
 
-.user-page .settings .member-media-frame {
-	margin-top: 25px;
-	position: relative;
-	padding: 10px;
-	width: 100%;
-	height: auto;
-	display: flex;
-	border-radius: 5px;
-}
+.user-page .settings .member-media-frame { /* Styles matching .user-page .settings .member-media-frame. */
+	margin-top: 25px; /* Sets margin top to 25px. */
+	position: relative; /* Chooses how the element is positioned to relative. */
+	padding: 10px; /* Sets space inside the element to 10px. */
+	width: 100%; /* Sets the width to 100%. */
+	height: auto; /* Sets the height to auto. */
+	display: flex; /* Chooses the layout mode to flex. */
+	border-radius: 5px; /* Sets border radius to 5px. */
+} /* Ends the current style rule. */
 
-.user-page .settings .member-media-frame .mb-image {
-	width: 100px;
-	height: 100px;
-	border-radius: 50%;
-}
+.user-page .settings .member-media-frame .mb-image { /* Styles matching .user-page .settings .member-media-frame .mb-. */
+	width: 100px; /* Sets the width to 100px. */
+	height: 100px; /* Sets the height to 100px. */
+	border-radius: 50%; /* Sets border radius to 50%. */
+} /* Ends the current style rule. */
 
-.user-page .settings .media-change-box {
-	position: relative;
-	margin-left: 20px;
-	width: auto;
-	height: 100%;
-	display: flex;
-	flex-direction: column;
-}
+.user-page .settings .media-change-box { /* Styles matching .user-page .settings .media-change-box. */
+	position: relative; /* Chooses how the element is positioned to relative. */
+	margin-left: 20px; /* Sets margin left to 20px. */
+	width: auto; /* Sets the width to auto. */
+	height: 100%; /* Sets the height to 100%. */
+	display: flex; /* Chooses the layout mode to flex. */
+	flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.user-page .settings .media-change-box span {
-	font-family: 'GT Walsheim Pro';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 16px;
-	line-height: 18px;
-	color: #140342;
-}
+.user-page .settings .media-change-box span { /* Styles matching .user-page .settings .media-change-box span. */
+	font-family: 'GT Walsheim Pro'; /* Sets font family to 'GT Walsheim Pro'. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 400; /* Sets font weight to 400. */
+	font-size: 16px; /* Sets font size to 16px. */
+	line-height: 18px; /* Sets line height to 18px. */
+	color: #140342; /* Sets the text color to #140342. */
+} /* Ends the current style rule. */
 
-.user-page .settings .media-change-box p {
-	margin: 10px 0px 14px 0px;
-	font-family: 'GT Walsheim Pro';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 14px;
-	line-height: 16px;
-	color: #4f547b;
-}
+.user-page .settings .media-change-box p { /* Styles matching .user-page .settings .media-change-box p. */
+	margin: 10px 0px 14px 0px; /* Sets space outside the element to 10px 0px 14px 0px. */
+	font-family: 'GT Walsheim Pro'; /* Sets font family to 'GT Walsheim Pro'. */
+	font-style: normal; /* Sets font style to normal. */
+	font-weight: 400; /* Sets font weight to 400. */
+	font-size: 14px; /* Sets font size to 14px. */
+	line-height: 16px; /* Sets line height to 16px. */
+	color: #4f547b; /* Sets the text color to #4f547b. */
+} /* Ends the current style rule. */
 
-.user-page .settings .up-del-box {
-	position: relative;
-	width: 37px;
-	height: 37px;
-	display: flex;
-	background: #cbcbcb;
-	border-radius: 8px;
-	justify-content: center;
-	align-items: center;
-}
+.user-page .settings .up-del-box { /* Styles matching .user-page .settings .up-del-box. */
+	position: relative; /* Chooses how the element is positioned to relative. */
+	width: 37px; /* Sets the width to 37px. */
+	height: 37px; /* Sets the height to 37px. */
+	display: flex; /* Chooses the layout mode to flex. */
+	background: #cbcbcb; /* Sets the background to #cbcbcb. */
+	border-radius: 8px; /* Sets border radius to 8px. */
+	justify-content: center; /* Sets justify content to center. */
+	align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.user-page .settings .up-del-box input {
-	position: absolute;
-	width: 20px;
-	height: 16px;
-	padding: 0;
-	background: red;
-	margin: -1px;
-	overflow: hidden;
-	clip: rect(0, 0, 0, 0);
-	border: 0;
-}
+.user-page .settings .up-del-box input { /* Styles matching .user-page .settings .up-del-box input. */
+	position: absolute; /* Chooses how the element is positioned to absolute. */
+	width: 20px; /* Sets the width to 20px. */
+	height: 16px; /* Sets the height to 16px. */
+	padding: 0; /* Sets space inside the element to 0. */
+	background: red; /* Sets the background to red. */
+	margin: -1px; /* Sets space outside the element to -1px. */
+	overflow: hidden; /* Controls content outside the element to hidden. */
+	clip: rect(0, 0, 0, 0); /* Sets clip to rect(0, 0, 0, 0). */
+	border: 0; /* Sets the outline to 0. */
+} /* Ends the current style rule. */
 
-.user-page .settings .save-box {
-	display: flex;
-	justify-content: flex-end;
-	margin-top: 25px;
-}
+.user-page .settings .save-box { /* Styles matching .user-page .settings .save-box. */
+	display: flex; /* Chooses the layout mode to flex. */
+	justify-content: flex-end; /* Sets justify content to flex-end. */
+	margin-top: 25px; /* Sets margin top to 25px. */
+} /* Ends the current style rule. */

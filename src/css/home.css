@@ -1,570 +1,570 @@
-.homepage {
-  width: 100%;
-  height: auto;
-}
+.homepage { /* Styles matching .homepage. */
+  width: 100%; /* Sets the width to 100%. */
+  height: auto; /* Sets the height to auto. */
+} /* Ends the current style rule. */
 
 /* Statistics */
 
-.homepage .static-frame {
-  width: 100%;
-  height: 236px;
-  background: #343434;
-}
+.homepage .static-frame { /* Styles matching .homepage .static-frame. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 236px; /* Sets the height to 236px. */
+  background: #343434; /* Sets the background to #343434. */
+} /* Ends the current style rule. */
 
-.homepage .static-frame .info {
-  height: 100%;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-}
+.homepage .static-frame .info { /* Styles matching .homepage .static-frame .info. */
+  height: 100%; /* Sets the height to 100%. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.homepage .static-frame .info .static-box {
-  width: 200px;
-  height: 116px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
+.homepage .static-frame .info .static-box { /* Styles matching .homepage .static-frame .info .static-box. */
+  width: 200px; /* Sets the width to 200px. */
+  height: 116px; /* Sets the height to 116px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+} /* Ends the current style rule. */
 
-.homepage .static-frame .info .static-box .static-num {
-  text-align: center;
-  font-family: "Poppins";
-  font-size: 54px;
-  font-style: normal;
-  font-weight: 600;
-  line-height: 80px;
-  color: #d7b686;
-}
+.homepage .static-frame .info .static-box .static-num { /* Styles matching .homepage .static-frame .info .static-box .st. */
+  text-align: center; /* Sets text align to center. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-size: 54px; /* Sets font size to 54px. */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 600; /* Sets font weight to 600. */
+  line-height: 80px; /* Sets line height to 80px. */
+  color: #d7b686; /* Sets the text color to #d7b686. */
+} /* Ends the current style rule. */
 
-.homepage .static-frame .info .static-box .static-text {
-  text-align: center;
-  font-family: "Poppins";
-  font-size: 20px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 30px;
-  color: #d7b586;
-}
+.homepage .static-frame .info .static-box .static-text { /* Styles matching .homepage .static-frame .info .static-box .st. */
+  text-align: center; /* Sets text align to center. */
+  font-family: "Poppins"; /* Sets font family to "Poppins". */
+  font-size: 20px; /* Sets font size to 20px. */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 500; /* Sets font weight to 500. */
+  line-height: 30px; /* Sets line height to 30px. */
+  color: #d7b586; /* Sets the text color to #d7b586. */
+} /* Ends the current style rule. */
 
 /* POPULAR DISHES */
 
-.homepage .popular-dishes-frame {
-  width: 100%;
-  height: 580px;
-  display: flex;
-  background: #F8F8FF;
-} 
+.homepage .popular-dishes-frame { /* Styles matching .homepage .popular-dishes-frame. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 580px; /* Sets the height to 580px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  background: #F8F8FF; /* Sets the background to #F8F8FF. */
+}  /* Ends the current style rule. */
 
-.homepage .popular-dishes-frame .popular-section {
- margin-top: 45px;
- display: flex;
- flex-direction: column;
- align-items: center;
-} 
+.homepage .popular-dishes-frame .popular-section { /* Styles matching .homepage .popular-dishes-frame .popular-sect. */
+ margin-top: 45px; /* Sets margin top to 45px. */
+ display: flex; /* Chooses the layout mode to flex. */
+ flex-direction: column; /* Sets flex direction to column. */
+ align-items: center; /* Sets align items to center. */
+}  /* Ends the current style rule. */
 
-.homepage .popular-dishes-frame .popular-section .category-title {
-  text-align: center;
-  font-family: "Roboto Serif", serif;
-  font-size: 36px;
-  font-style: normal;
-  font-weight: 600;
-  line-height: normal;
-  letter-spacing: 1.44px;
-}
+.homepage .popular-dishes-frame .popular-section .category-title { /* Styles matching .homepage .popular-dishes-frame .popular-sect. */
+  text-align: center; /* Sets text align to center. */
+  font-family: "Roboto Serif", serif; /* Sets font family to "Roboto Serif", serif. */
+  font-size: 36px; /* Sets font size to 36px. */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 600; /* Sets font weight to 600. */
+  line-height: normal; /* Sets line height to normal. */
+  letter-spacing: 1.44px; /* Sets letter spacing to 1.44px. */
+} /* Ends the current style rule. */
 
-.homepage .popular-dishes-frame .popular-section .cards-frame {
- width: 100%;
- margin-top: 43px;
- display: flex;
- flex-direction: row;
- justify-content: space-between;
- gap: 24px;
-} 
+.homepage .popular-dishes-frame .popular-section .cards-frame { /* Styles matching .homepage .popular-dishes-frame .popular-sect. */
+ width: 100%; /* Sets the width to 100%. */
+ margin-top: 43px; /* Sets margin top to 43px. */
+ display: flex; /* Chooses the layout mode to flex. */
+ flex-direction: row; /* Sets flex direction to row. */
+ justify-content: space-between; /* Sets justify content to space-between. */
+ gap: 24px; /* Sets space between children to 24px. */
+}  /* Ends the current style rule. */
 
-.homepage .popular-dishes-frame .popular-section .cards-frame .card {
-  flex: 1 1 0;
-  min-width: 0;
-  min-height: 430px;
-  cursor: pointer;
-}
+.homepage .popular-dishes-frame .popular-section .cards-frame .card { /* Styles matching .homepage .popular-dishes-frame .popular-sect. */
+  flex: 1 1 0; /* Sets flex to 1 1 0. */
+  min-width: 0; /* Sets min width to 0. */
+  min-height: 430px; /* Sets min height to 430px. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+} /* Ends the current style rule. */
 
-.homepage .popular-dishes-frame .popular-section .cards-frame .card .card-cover {
-  background: linear-gradient(
+.homepage .popular-dishes-frame .popular-section .cards-frame .card .card-cover { /* Styles matching .homepage .popular-dishes-frame .popular-sect. */
+  background: linear-gradient( /* Sets the background to linear-gradient(. */
       to top,
       rgba(0, 0, 0, 0.4),
       rgba(0, 0, 0, 0) 200px
     ),
     linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0) 300px);
-}
+} /* Ends the current style rule. */
 
-@media (max-width: 900px) {
-  .homepage .popular-dishes-frame .popular-section .cards-frame {
-    flex-wrap: wrap;
-  }
+@media (max-width: 900px) { /* Applies the styles below under this rule. */
+  .homepage .popular-dishes-frame .popular-section .cards-frame { /* Styles matching .homepage .popular-dishes-frame .popular-sect. */
+    flex-wrap: wrap; /* Sets flex wrap to wrap. */
+  } /* Ends the current style rule. */
 
-  .homepage .popular-dishes-frame .popular-section .cards-frame .card {
-    flex: 1 1 calc(50% - 24px);
-  }
-}
+  .homepage .popular-dishes-frame .popular-section .cards-frame .card { /* Styles matching .homepage .popular-dishes-frame .popular-sect. */
+    flex: 1 1 calc(50% - 24px); /* Sets flex to 1 1 calc(50% - 24px). */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
-@media (max-width: 600px) {
-  .homepage .popular-dishes-frame .popular-section .cards-frame .card {
-    flex-basis: 100%;
-  }
-}
+@media (max-width: 600px) { /* Applies the styles below under this rule. */
+  .homepage .popular-dishes-frame .popular-section .cards-frame .card { /* Styles matching .homepage .popular-dishes-frame .popular-sect. */
+    flex-basis: 100%; /* Sets flex basis to 100%. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
 /* FRESH MENU */
 
-.homepage .new-products-frame {
-  width: 100%;
-  min-height: 450px;
-  display: flex;
-  background: #f8f8ff;
-}
+.homepage .new-products-frame { /* Styles matching .homepage .new-products-frame. */
+  width: 100%; /* Sets the width to 100%. */
+  min-height: 450px; /* Sets min height to 450px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .main {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-top: 26px;
-}
+.homepage .new-products-frame .main { /* Styles matching .homepage .new-products-frame .main. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center; /* Sets align items to center. */
+  margin-top: 26px; /* Sets margin top to 26px. */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .category-title {
-  text-align: center;
-  font-family: "Roboto Serif", serif;
-  font-size: 28px;
-  font-weight: 600;
-  line-height: normal;
-}
+.homepage .new-products-frame .category-title { /* Styles matching .homepage .new-products-frame .category-title. */
+  text-align: center; /* Sets text align to center. */
+  font-family: "Roboto Serif", serif; /* Sets font family to "Roboto Serif", serif. */
+  font-size: 28px; /* Sets font size to 28px. */
+  font-weight: 600; /* Sets font weight to 600. */
+  line-height: normal; /* Sets line height to normal. */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .cards-frame {
-  width: 100%;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  gap: 24px;
-  margin-top: 26px;
-}
+.homepage .new-products-frame .cards-frame { /* Styles matching .homepage .new-products-frame .cards-frame. */
+  width: 100%; /* Sets the width to 100%. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  gap: 24px; /* Sets space between children to 24px. */
+  margin-top: 26px; /* Sets margin top to 26px. */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .cards-frame .card {
-  flex: 1 1 0;
-  min-width: 0;
-  overflow: hidden;
-  border-radius: 12px;
-  background: #fff;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-}
+.homepage .new-products-frame .cards-frame .card { /* Styles matching .homepage .new-products-frame .cards-frame .c. */
+  flex: 1 1 0; /* Sets flex to 1 1 0. */
+  min-width: 0; /* Sets min width to 0. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  border-radius: 12px; /* Sets border radius to 12px. */
+  background: #fff; /* Sets the background to #fff. */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Sets box shadow to 0 2px 4px rgba(0, 0, 0, 0.2). */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .cards-frame .image-frame {
-  position: relative;
-  padding: 0;
-}
+.homepage .new-products-frame .cards-frame .image-frame { /* Styles matching .homepage .new-products-frame .cards-frame .i. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  padding: 0; /* Sets space inside the element to 0. */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .cards-frame .image-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
+.homepage .new-products-frame .cards-frame .image-frame img { /* Styles matching .homepage .new-products-frame .cards-frame .i. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  object-fit: cover; /* Sets object fit to cover. */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .cards-frame .product-sale {
-  position: absolute;
-  z-index: 2;
-  top: 8px;
-  left: 10px;
-  padding: 4px 8px;
-  border-radius: 12px;
-  background: #f8941f;
-  color: #fff;
-  font-size: 9px;
-  font-weight: 600;
-  line-height: 1;
-  text-transform: uppercase;
-}
+.homepage .new-products-frame .cards-frame .product-sale { /* Styles matching .homepage .new-products-frame .cards-frame .p. */
+  position: absolute; /* Chooses how the element is positioned to absolute. */
+  z-index: 2; /* Sets z index to 2. */
+  top: 8px; /* Sets top to 8px. */
+  left: 10px; /* Sets left to 10px. */
+  padding: 4px 8px; /* Sets space inside the element to 4px 8px. */
+  border-radius: 12px; /* Sets border radius to 12px. */
+  background: #f8941f; /* Sets the background to #f8941f. */
+  color: #fff; /* Sets the text color to #fff. */
+  font-size: 9px; /* Sets font size to 9px. */
+  font-weight: 600; /* Sets font weight to 600. */
+  line-height: 1; /* Sets line height to 1. */
+  text-transform: uppercase; /* Sets text transform to uppercase. */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .cards-frame .product-detail {
-  min-height: 38px;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 8px 12px;
-  background: #fff;
-}
+.homepage .new-products-frame .cards-frame .product-detail { /* Styles matching .homepage .new-products-frame .cards-frame .p. */
+  min-height: 38px; /* Sets min height to 38px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  gap: 8px; /* Sets space between children to 8px. */
+  padding: 8px 12px; /* Sets space inside the element to 8px 12px. */
+  background: #fff; /* Sets the background to #fff. */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .cards-frame .product-detail > * {
-  font-size: 11px;
-}
+.homepage .new-products-frame .cards-frame .product-detail > * { /* Styles matching .homepage .new-products-frame .cards-frame .p. */
+  font-size: 11px; /* Sets font size to 11px. */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .cards-frame .view-count {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
+.homepage .new-products-frame .cards-frame .view-count { /* Styles matching .homepage .new-products-frame .cards-frame .v. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  gap: 4px; /* Sets space between children to 4px. */
+} /* Ends the current style rule. */
 
-.homepage .new-products-frame .cards-frame .view-count svg {
-  font-size: 15px;
-}
+.homepage .new-products-frame .cards-frame .view-count svg { /* Styles matching .homepage .new-products-frame .cards-frame .v. */
+  font-size: 15px; /* Sets font size to 15px. */
+} /* Ends the current style rule. */
 
-@media (max-width: 900px) {
-  .homepage .new-products-frame .cards-frame {
-    flex-wrap: wrap;
-  }
+@media (max-width: 900px) { /* Applies the styles below under this rule. */
+  .homepage .new-products-frame .cards-frame { /* Styles matching .homepage .new-products-frame .cards-frame. */
+    flex-wrap: wrap; /* Sets flex wrap to wrap. */
+  } /* Ends the current style rule. */
 
-  .homepage .new-products-frame .cards-frame .card {
-    flex: 1 1 calc(50% - 24px);
-  }
-}
+  .homepage .new-products-frame .cards-frame .card { /* Styles matching .homepage .new-products-frame .cards-frame .c. */
+    flex: 1 1 calc(50% - 24px); /* Sets flex to 1 1 calc(50% - 24px). */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
-@media (max-width: 600px) {
-  .homepage .new-products-frame .cards-frame .card {
-    flex-basis: 100%;
-  }
-}
+@media (max-width: 600px) { /* Applies the styles below under this rule. */
+  .homepage .new-products-frame .cards-frame .card { /* Styles matching .homepage .new-products-frame .cards-frame .c. */
+    flex-basis: 100%; /* Sets flex basis to 100%. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
 /* ADVERTISEMENT */
 
-.homepage .advertisement-gap {
-  height: 96px;
-  min-height: 96px;
-  flex: 0 0 96px;
-  background: #f8f8ff;
-}
+.homepage .advertisement-gap { /* Styles matching .homepage .advertisement-gap. */
+  height: 96px; /* Sets the height to 96px. */
+  min-height: 96px; /* Sets min height to 96px. */
+  flex: 0 0 96px; /* Sets flex to 0 0 96px. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.homepage .ads-restaurant-frame {
-  width: 100%;
-  height: 693px;
-  display: flex;
-  overflow: hidden;
-  transform: perspective(0px);
-}
+.homepage .ads-restaurant-frame { /* Styles matching .homepage .ads-restaurant-frame. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 693px; /* Sets the height to 693px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  transform: perspective(0px); /* Moves or scales the element to perspective(0px). */
+} /* Ends the current style rule. */
 
-.homepage .ads-restaurant-frame .ads-video {
-  width: 100%;
-  background: #0c0e12;
-  display: flex;
-  transform: scale(1.5);
-  overflow: hidden;
-}
+.homepage .ads-restaurant-frame .ads-video { /* Styles matching .homepage .ads-restaurant-frame .ads-video. */
+  width: 100%; /* Sets the width to 100%. */
+  background: #0c0e12; /* Sets the background to #0c0e12. */
+  display: flex; /* Chooses the layout mode to flex. */
+  transform: scale(1.5); /* Moves or scales the element to scale(1.5). */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+} /* Ends the current style rule. */
 
 /* ACTIVE USERS */
 
-.homepage .active-users-frame {
-  width: 100%;
-  min-height: 380px;
-  display: flex;
-  background: #f8f8ff;
-}
+.homepage .active-users-frame { /* Styles matching .homepage .active-users-frame. */
+  width: 100%; /* Sets the width to 100%. */
+  min-height: 380px; /* Sets min height to 380px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+} /* Ends the current style rule. */
 
-.homepage .active-users-frame .main {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-top: 64px;
-}
+.homepage .active-users-frame .main { /* Styles matching .homepage .active-users-frame .main. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center; /* Sets align items to center. */
+  margin-top: 64px; /* Sets margin top to 64px. */
+} /* Ends the current style rule. */
 
-.homepage .active-users-frame .category-title {
-  text-align: center;
-  font-family: "Roboto Serif", serif;
-  font-size: 28px;
-  font-weight: 600;
-  line-height: normal;
-}
+.homepage .active-users-frame .category-title { /* Styles matching .homepage .active-users-frame .category-title. */
+  text-align: center; /* Sets text align to center. */
+  font-family: "Roboto Serif", serif; /* Sets font family to "Roboto Serif", serif. */
+  font-size: 28px; /* Sets font size to 28px. */
+  font-weight: 600; /* Sets font weight to 600. */
+  line-height: normal; /* Sets line height to normal. */
+} /* Ends the current style rule. */
 
-.homepage .active-users-frame .cards-frame {
-  width: 100%;
-  max-width: 930px;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  gap: 12px;
-  margin: 34px auto 32px;
-}
+.homepage .active-users-frame .cards-frame { /* Styles matching .homepage .active-users-frame .cards-frame. */
+  width: 100%; /* Sets the width to 100%. */
+  max-width: 930px; /* Sets max width to 930px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: center; /* Sets justify content to center. */
+  gap: 12px; /* Sets space between children to 12px. */
+  margin: 34px auto 32px; /* Sets space outside the element to 34px auto 32px. */
+} /* Ends the current style rule. */
 
-.homepage .active-users-frame .cards-frame .card {
-  flex: 1 1 0;
-  min-width: 0;
-  overflow: hidden;
-  border: 0;
-  border-radius: 9px;
-  background: #fff;
-  box-shadow: none;
-}
+.homepage .active-users-frame .cards-frame .card { /* Styles matching .homepage .active-users-frame .cards-frame .c. */
+  flex: 1 1 0; /* Sets flex to 1 1 0. */
+  min-width: 0; /* Sets min width to 0. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+  border: 0; /* Sets the outline to 0. */
+  border-radius: 9px; /* Sets border radius to 9px. */
+  background: #fff; /* Sets the background to #fff. */
+  box-shadow: none; /* Sets box shadow to none. */
+} /* Ends the current style rule. */
 
-.homepage .active-users-frame .cards-frame .member-image {
-  padding: 0;
-}
+.homepage .active-users-frame .cards-frame .member-image { /* Styles matching .homepage .active-users-frame .cards-frame .m. */
+  padding: 0; /* Sets space inside the element to 0. */
+} /* Ends the current style rule. */
 
-.homepage .active-users-frame .cards-frame .member-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-}
+.homepage .active-users-frame .cards-frame .member-image img { /* Styles matching .homepage .active-users-frame .cards-frame .m. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  object-fit: cover; /* Sets object fit to cover. */
+  object-position: center top; /* Sets object position to center top. */
+} /* Ends the current style rule. */
 
-.homepage .active-users-frame .cards-frame .member-nickname {
-  min-height: 24px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 3px 8px;
-  background: #fff;
-  text-align: center;
-}
+.homepage .active-users-frame .cards-frame .member-nickname { /* Styles matching .homepage .active-users-frame .cards-frame .m. */
+  min-height: 24px; /* Sets min height to 24px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+  padding: 3px 8px; /* Sets space inside the element to 3px 8px. */
+  background: #fff; /* Sets the background to #fff. */
+  text-align: center; /* Sets text align to center. */
+} /* Ends the current style rule. */
 
-.homepage .active-users-frame .cards-frame .member-nickname > * {
-  color: #171717;
-  font-family: "Roboto Serif", serif;
-  font-size: 11px;
-  font-weight: 500;
-  line-height: 1.2;
-}
+.homepage .active-users-frame .cards-frame .member-nickname > * { /* Styles matching .homepage .active-users-frame .cards-frame .m. */
+  color: #171717; /* Sets the text color to #171717. */
+  font-family: "Roboto Serif", serif; /* Sets font family to "Roboto Serif", serif. */
+  font-size: 11px; /* Sets font size to 11px. */
+  font-weight: 500; /* Sets font weight to 500. */
+  line-height: 1.2; /* Sets line height to 1.2. */
+} /* Ends the current style rule. */
 
-.homepage .active-users-frame .cards-frame .no-data {
-  width: 100%;
-  padding: 32px 16px;
-  color: #555;
-  text-align: center;
-}
+.homepage .active-users-frame .cards-frame .no-data { /* Styles matching .homepage .active-users-frame .cards-frame .n. */
+  width: 100%; /* Sets the width to 100%. */
+  padding: 32px 16px; /* Sets space inside the element to 32px 16px. */
+  color: #555; /* Sets the text color to #555. */
+  text-align: center; /* Sets text align to center. */
+} /* Ends the current style rule. */
 
-@media (max-width: 700px) {
-  .homepage .active-users-frame .cards-frame {
-    max-width: 500px;
-    flex-wrap: wrap;
-  }
+@media (max-width: 700px) { /* Applies the styles below under this rule. */
+  .homepage .active-users-frame .cards-frame { /* Styles matching .homepage .active-users-frame .cards-frame. */
+    max-width: 500px; /* Sets max width to 500px. */
+    flex-wrap: wrap; /* Sets flex wrap to wrap. */
+  } /* Ends the current style rule. */
 
-  .homepage .active-users-frame .cards-frame .card {
-    flex: 1 1 calc(50% - 12px);
-  }
-}
+  .homepage .active-users-frame .cards-frame .card { /* Styles matching .homepage .active-users-frame .cards-frame .c. */
+    flex: 1 1 calc(50% - 12px); /* Sets flex to 1 1 calc(50% - 12px). */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
-@media (max-width: 420px) {
-  .homepage .active-users-frame .cards-frame .card {
-    flex-basis: 100%;
-  }
-}
+@media (max-width: 420px) { /* Applies the styles below under this rule. */
+  .homepage .active-users-frame .cards-frame .card { /* Styles matching .homepage .active-users-frame .cards-frame .c. */
+    flex-basis: 100%; /* Sets flex basis to 100%. */
+  } /* Ends the current style rule. */
+} /* Ends the current style rule. */
 
 
 /** EVENTS **/
 
-.homepage .events-frame {
-  width: 100%;
-  height: 745px;
-  background: #f8f8ff;
-  display: flex;
-}
+.homepage .events-frame { /* Styles matching .homepage .events-frame. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 745px; /* Sets the height to 745px. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  display: flex; /* Chooses the layout mode to flex. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .category-title {
-  font-family: "Dancing Script";
-  font-style: normal;
-  font-weight: 700;
-  font-size: 36px;
-  line-height: 43px;
-  padding-top: 20px;
-}
+.homepage .events-frame .category-title { /* Styles matching .homepage .events-frame .category-title. */
+  font-family: "Dancing Script"; /* Sets font family to "Dancing Script". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 700; /* Sets font weight to 700. */
+  font-size: 36px; /* Sets font size to 36px. */
+  line-height: 43px; /* Sets line height to 43px. */
+  padding-top: 20px; /* Sets padding top to 20px. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .events-main {
-  position: relative;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
+.homepage .events-frame .events-main { /* Styles matching .homepage .events-frame .events-main. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  width: 100%; /* Sets the width to 100%. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  justify-content: center; /* Sets justify content to center. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .events-main .events-text {
-  width: auto;
-  height: 70px;
-  margin-bottom: 40px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
+.homepage .events-frame .events-main .events-text { /* Styles matching .homepage .events-frame .events-main .events-. */
+  width: auto; /* Sets the width to auto. */
+  height: 70px; /* Sets the height to 70px. */
+  margin-bottom: 40px; /* Sets margin bottom to 40px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center; /* Sets align items to center. */
+  justify-content: center; /* Sets justify content to center. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .events-main .prev-next-frame {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 16px;
-  width: 250px;
-  margin: 40px 0 40px 0;
-  height: 25px;
-}
+.homepage .events-frame .events-main .prev-next-frame { /* Styles matching .homepage .events-frame .events-main .prev-ne. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  display: flex; /* Chooses the layout mode to flex. */
+  justify-content: center; /* Sets justify content to center. */
+  align-items: center; /* Sets align items to center. */
+  gap: 16px; /* Sets space between children to 16px. */
+  width: 250px; /* Sets the width to 250px. */
+  margin: 40px 0 40px 0; /* Sets space outside the element to 40px 0 40px 0. */
+  height: 25px; /* Sets the height to 25px. */
+} /* Ends the current style rule. */
 
 .homepage .events-frame .events-main .prev-next-frame .swiper-button-prev,
-.homepage .events-frame .events-main .prev-next-frame .swiper-button-next {
-  position: static;
-  flex: 0 0 24px;
-  width: 24px;
-  height: 24px;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
-}
+.homepage .events-frame .events-main .prev-next-frame .swiper-button-next { /* Styles matching .homepage .events-frame .events-main .prev-ne. */
+  position: static; /* Chooses how the element is positioned to static. */
+  flex: 0 0 24px; /* Sets flex to 0 0 24px. */
+  width: 24px; /* Sets the width to 24px. */
+  height: 24px; /* Sets the height to 24px. */
+  margin: 0; /* Sets space outside the element to 0. */
+  padding: 0; /* Sets space inside the element to 0. */
+  border: 0; /* Sets the outline to 0. */
+  background: transparent; /* Sets the background to transparent. */
+  cursor: pointer; /* Chooses the mouse pointer style to pointer. */
+} /* Ends the current style rule. */
 
 .homepage .events-frame .events-main .prev-next-frame .swiper-button-prev::after,
-.homepage .events-frame .events-main .prev-next-frame .swiper-button-next::after {
-  content: none;
-}
+.homepage .events-frame .events-main .prev-next-frame .swiper-button-next::after { /* Styles matching .homepage .events-frame .events-main .prev-ne. */
+  content: none; /* Sets content to none. */
+} /* Ends the current style rule. */
 
 .homepage .events-frame .events-main .prev-next-frame .swiper-button-prev img,
-.homepage .events-frame .events-main .prev-next-frame .swiper-button-next img {
-  display: block;
-  width: 24px;
-  height: 24px;
-}
+.homepage .events-frame .events-main .prev-next-frame .swiper-button-next img { /* Styles matching .homepage .events-frame .events-main .prev-ne. */
+  display: block; /* Chooses the layout mode to block. */
+  width: 24px; /* Sets the width to 24px. */
+  height: 24px; /* Sets the height to 24px. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .dot-frame-pagination {
-  position: relative;
-  width: auto;
-  display: flex;
-}
+.homepage .events-frame .dot-frame-pagination { /* Styles matching .homepage .events-frame .dot-frame-pagination. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  width: auto; /* Sets the width to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .events-main .events-info {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-}
+.homepage .events-frame .events-main .events-info { /* Styles matching .homepage .events-frame .events-main .events-. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .events-info .events-info-frame {
-  position: relative;
-  width: 500px;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
+.homepage .events-frame .events-info .events-info-frame { /* Styles matching .homepage .events-frame .events-info .events-. */
+  position: relative; /* Chooses how the element is positioned to relative. */
+  width: 500px; /* Sets the width to 500px. */
+  height: 100%; /* Sets the height to 100%. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .events-img {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  border-radius: 10px;
-  background-size: cover;
-  overflow: hidden;
-}
+.homepage .events-frame .events-img { /* Styles matching .homepage .events-frame .events-img. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  display: flex; /* Chooses the layout mode to flex. */
+  border-radius: 10px; /* Sets border radius to 10px. */
+  background-size: cover; /* Sets background size to cover. */
+  overflow: hidden; /* Controls content outside the element to hidden. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .events-img .events-photo {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: inherit;
-}
+.homepage .events-frame .events-img .events-photo { /* Styles matching .homepage .events-frame .events-img .events-p. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  object-fit: cover; /* Sets object fit to cover. */
+  border-radius: inherit; /* Sets border radius to inherit. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .events-desc {
-  position: absolute;
-  margin-bottom: 7px;
-  padding: 10px;
-  display: flex;
-  width: 90%;
-  height: auto;
-  bottom: 5px;
-  background: #f8f8ff;
-  box-shadow: 0px 40px 30px rgba(25, 25, 46, 0.04);
-  border-radius: 8px;
-}
+.homepage .events-frame .events-desc { /* Styles matching .homepage .events-frame .events-desc. */
+  position: absolute; /* Chooses how the element is positioned to absolute. */
+  margin-bottom: 7px; /* Sets margin bottom to 7px. */
+  padding: 10px; /* Sets space inside the element to 10px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  width: 90%; /* Sets the width to 90%. */
+  height: auto; /* Sets the height to auto. */
+  bottom: 5px; /* Sets bottom to 5px. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  box-shadow: 0px 40px 30px rgba(25, 25, 46, 0.04); /* Sets box shadow to 0px 40px 30px rgba(25, 25, 46, 0.04). */
+  border-radius: 8px; /* Sets border radius to 8px. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .events-desc .events-bott {
-  width: 97%;
-  height: auto;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-}
+.homepage .events-frame .events-desc .events-bott { /* Styles matching .homepage .events-frame .events-desc .events-. */
+  width: 97%; /* Sets the width to 97%. */
+  height: auto; /* Sets the height to auto. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .events-desc .events-bott .bott-left {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-}
+.homepage .events-frame .events-desc .events-bott .bott-left { /* Styles matching .homepage .events-frame .events-desc .events-. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 100%; /* Sets the height to 100%. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: column; /* Sets flex direction to column. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .bott-left .event-title-speaker {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-}
+.homepage .events-frame .bott-left .event-title-speaker { /* Styles matching .homepage .events-frame .bott-left .event-tit. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .event-title-speaker .event-organizator {
-  display: flex;
-  align-items: center;
-}
+.homepage .events-frame .event-title-speaker .event-organizator { /* Styles matching .homepage .events-frame .event-title-speaker . */
+  display: flex; /* Chooses the layout mode to flex. */
+  align-items: center; /* Sets align items to center. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .event-title-speaker .event-organizator img {
-  width: 20px;
-  margin-right: 10px;
-}
+.homepage .events-frame .event-title-speaker .event-organizator img { /* Styles matching .homepage .events-frame .event-title-speaker . */
+  width: 20px; /* Sets the width to 20px. */
+  margin-right: 10px; /* Sets margin right to 10px. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .event-organizator .spec-text-author {
-  font-family: "GT Walsheim Pro";
-  font-style: normal;
-  line-height: 34px;
-  color: #140342;
-}
+.homepage .events-frame .event-organizator .spec-text-author { /* Styles matching .homepage .events-frame .event-organizator .s. */
+  font-family: "GT Walsheim Pro"; /* Sets font family to "GT Walsheim Pro". */
+  font-style: normal; /* Sets font style to normal. */
+  line-height: 34px; /* Sets line height to 34px. */
+  color: #140342; /* Sets the text color to #140342. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .bott-left .text-desc {
-  margin-top: 10px;
-  font-family: "GT Walsheim Pro";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 26px;
-  color: #4f547b;
-}
+.homepage .events-frame .bott-left .text-desc { /* Styles matching .homepage .events-frame .bott-left .text-desc. */
+  margin-top: 10px; /* Sets margin top to 10px. */
+  font-family: "GT Walsheim Pro"; /* Sets font family to "GT Walsheim Pro". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 17px; /* Sets font size to 17px. */
+  line-height: 26px; /* Sets line height to 26px. */
+  color: #4f547b; /* Sets the text color to #4f547b. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .bott-left .bott-info {
-  margin-top: 10px;
-  display: flex;
-  justify-content: flex-end;
-  flex-direction: row;
-  width: 100%;
-  height: 16px;
-}
+.homepage .events-frame .bott-left .bott-info { /* Styles matching .homepage .events-frame .bott-left .bott-info. */
+  margin-top: 10px; /* Sets margin top to 10px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  justify-content: flex-end; /* Sets justify content to flex-end. */
+  flex-direction: row; /* Sets flex direction to row. */
+  width: 100%; /* Sets the width to 100%. */
+  height: 16px; /* Sets the height to 16px. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .bott-info .bott-info-main {
-  margin-left: 10px;
-  display: flex;
-  justify-content: space-between;
-  flex-direction: row;
-  width: auto;
-  height: 100%;
-  font-family: "GT Walsheim Pro";
-  font-style: normal;
-  font-weight: 400;
-  font-size: 14px;
-  line-height: 16px;
-  color: #4f547b;
-}
+.homepage .events-frame .bott-info .bott-info-main { /* Styles matching .homepage .events-frame .bott-info .bott-info. */
+  margin-left: 10px; /* Sets margin left to 10px. */
+  display: flex; /* Chooses the layout mode to flex. */
+  justify-content: space-between; /* Sets justify content to space-between. */
+  flex-direction: row; /* Sets flex direction to row. */
+  width: auto; /* Sets the width to auto. */
+  height: 100%; /* Sets the height to 100%. */
+  font-family: "GT Walsheim Pro"; /* Sets font family to "GT Walsheim Pro". */
+  font-style: normal; /* Sets font style to normal. */
+  font-weight: 400; /* Sets font weight to 400. */
+  font-size: 14px; /* Sets font size to 14px. */
+  line-height: 16px; /* Sets line height to 16px. */
+  color: #4f547b; /* Sets the text color to #4f547b. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .bott-info .bott-info-main img {
-  margin-right: 10px;
-}
+.homepage .events-frame .bott-info .bott-info-main img { /* Styles matching .homepage .events-frame .bott-info .bott-info. */
+  margin-right: 10px; /* Sets margin right to 10px. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .swiper-wrapper {
-  display: flex;
-  flex-direction: row;
-}
+.homepage .events-frame .swiper-wrapper { /* Styles matching .homepage .events-frame .swiper-wrapper. */
+  display: flex; /* Chooses the layout mode to flex. */
+  flex-direction: row; /* Sets flex direction to row. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .swiper-pagination-bullet {
-  margin-right: 5px;
-  width: 8px;
-  height: 8px;
-  text-align: center;
-  opacity: 1;
-  background: #f8f8ff;
-  border-radius: 50%;
-}
+.homepage .events-frame .swiper-pagination-bullet { /* Styles matching .homepage .events-frame .swiper-pagination-bu. */
+  margin-right: 5px; /* Sets margin right to 5px. */
+  width: 8px; /* Sets the width to 8px. */
+  height: 8px; /* Sets the height to 8px. */
+  text-align: center; /* Sets text align to center. */
+  opacity: 1; /* Sets transparency to 1. */
+  background: #f8f8ff; /* Sets the background to #f8f8ff. */
+  border-radius: 50%; /* Sets border radius to 50%. */
+} /* Ends the current style rule. */
 
-.homepage .events-frame .swiper-pagination-bullet-active {
-  background: #343434;
-  border-radius: 50%;
-}
+.homepage .events-frame .swiper-pagination-bullet-active { /* Styles matching .homepage .events-frame .swiper-pagination-bu. */
+  background: #343434; /* Sets the background to #343434. */
+  border-radius: 50%; /* Sets border radius to 50%. */
+} /* Ends the current style rule. */
