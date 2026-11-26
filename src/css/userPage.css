@@ -125,7 +125,7 @@
 } /* Ends the current style rule. */
 
 .user-page .order-info-box .order-user-name { /* Styles matching .user-page .order-info-box .order-user-name. */
-	margin-top: 10px; /* Sets margin top to 10px. */
+	margin-top: 55px; /* Keeps the name clear of the profile image. */
 	font-family: 'Commissioner'; /* Sets font family to 'Commissioner'. */
 	font-style: normal; /* Sets font style to normal. */
 	font-weight: 500; /* Sets font weight to 500. */

@@ -5,8 +5,16 @@ import TelegramIcon from "@mui/icons-material/Telegram";
 import YouTubeIcon from "@mui/icons-material/YouTube";
 import { Settings } from "./Settings";
 import "../../../css/userPage.css";
+import { useHistory } from "react-router-dom";
+import { useGlobals } from "../../hooks/useGlobals";
+import { serverApi } from "../../../lib/config";
+import { MemberType } from "../../../lib/enums/member_enum";
 
 export default function UserPage() {
+  const history = useHistory();
+  const { authMember } = useGlobals();
+
+  if (!authMember) history.push("/");
   return (
     <div className={"user-page"}>
       <Container>
@@ -28,17 +36,42 @@ export default function UserPage() {
                 alignItems={"center"}
               >
                 <div className={"order-user-img"}>
-                  <img
-                    src={"/icons/default-user.svg"}
-                    className={"order-user-avatar"}
-                  />
-                  <div className={"order-user-icon-box"}>
-                    <img src={"/icons/user-badge.svg"} />
+                  <div style={{ position: "relative", width: 150, height: 150 }}>
+                    <img
+                      src={authMember?.memberImage ? `${serverApi}/${authMember.memberImage}` : "/icons/default-user.svg"}
+                      className={"order-user-avatar"}
+                    />
+                    <div
+                      className={"order-user-icon-box"}
+                      style={{ top: "auto", bottom: -5, right: -5 }}
+                    >
+                      <img
+                        src={
+                          authMember?.memberType === MemberType.RESTAURANT
+                            ? "/icons/restaurant.svg"
+                            : "/icons/user-badge.svg"
+                        }
+                        alt={
+                          authMember?.memberType === MemberType.RESTAURANT
+                            ? "Restaurant badge"
+                            : "User badge"
+                        }
+                        style={{ width: "100%", height: "100%", objectFit: "contain" }}
+                      />
+                    </div>
                   </div>
                 </div>
-                <span className={"order-user-name"}>Martin</span>
-                <span className={"order-user-prof"}>User</span>
-                <span className={"order-user-prof"}>No address</span>
+                <span className={"order-user-name"}>
+                  {authMember?.memberNick}
+                </span>
+                <span className={"order-user-prof"}>
+                  {authMember?.memberType}
+                </span>
+                <span className={"order-user-prof"}>
+                  {authMember?.memberAddress
+                    ? authMember.memberAddress
+                    : "no address"}
+                </span>
               </Box>
               <Box className={"user-media-box"}>
                 <FacebookIcon />
